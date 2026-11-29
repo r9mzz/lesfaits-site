@@ -206,6 +206,17 @@ h1,h2,h3{font-weight:var(--titre-poids);letter-spacing:var(--titre-ls);line-heig
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.apparait{opacity:1;transform:none}}
 .squelette{background:linear-gradient(90deg,var(--rule),var(--card),var(--rule));background-size:200% 100%;animation:sq 1.4s infinite;border-radius:var(--radius-s);min-height:120px}
 @keyframes sq{to{background-position:-200% 0}}
+@media (max-width:900px){
+ #breves{display:none}
+ .sec{padding-block:36px}
+ .sec-tete{margin-bottom:18px}.sec-tete p{display:none}
+ .une{min-height:380px}
+ .cote{grid-template-rows:none}.mini:nth-child(3){display:none}
+ .carte{flex-direction:row}.carte .img{flex:0 0 104px;aspect-ratio:auto}.carte .corps{padding:12px 14px}.carte h3{font-size:16px}
+ .regles{grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.regle p{display:none}.regle h3{font-size:15px;margin:8px 0 0}
+ .sombre .intro{font-size:16px}
+ .pied{padding-block:40px 100px;grid-template-columns:1fr}.pied>div:not(:first-child){display:none}
+}
 </style>
   <script src="/src/newsletter.js?v=6" defer></script>
 </head>
@@ -383,7 +394,7 @@ h1,h2,h3{font-weight:var(--titre-poids);letter-spacing:var(--titre-ls);line-heig
     /* grille filtrable */
     var dejaUne={};une.forEach(function(a){dejaUne[a.slug]=1});
     var reste=articles.filter(function(a){return !dejaUne[a.slug]});
-    var filtre="",montres=8,grille=document.getElementById("grille"),plus=document.getElementById("plus");
+    var PAS=matchMedia("(max-width:900px)").matches?4:8,filtre="",montres=PAS,grille=document.getElementById("grille"),plus=document.getElementById("plus");
     function dessiner(){
       var l=reste.filter(function(a){return !filtre||a.categorie===filtre});
       grille.innerHTML=l.slice(0,montres).map(function(a){
@@ -391,10 +402,10 @@ h1,h2,h3{font-weight:var(--titre-poids);letter-spacing:var(--titre-ls);line-heig
       grille.querySelectorAll("img").forEach(cacherSiErreur);
       plus.parentNode.hidden=l.length<=montres;
     }
-    function choisir(cat){filtre=cat;montres=8;document.querySelectorAll(".puce").forEach(function(p){p.setAttribute("aria-pressed",String(p.dataset.cat===cat))});dessiner()}
+    function choisir(cat){filtre=cat;montres=PAS;document.querySelectorAll(".puce").forEach(function(p){p.setAttribute("aria-pressed",String(p.dataset.cat===cat))});dessiner()}
     document.querySelectorAll(".puce").forEach(function(p){p.addEventListener("click",function(){choisir(p.dataset.cat)})});
     document.querySelectorAll(".menu a").forEach(function(m){m.addEventListener("click",function(){choisir(m.dataset.cat)})});
-    plus.addEventListener("click",function(){montres+=8;dessiner()});
+    plus.addEventListener("click",function(){montres+=PAS;dessiner()});
     dessiner();
 
     /* brèves */
