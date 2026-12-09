@@ -5,13 +5,22 @@
     <link>https://lesfaits.info/</link>
     <description>Journal numérique français rédigé par IA. Juste les faits. Aucun parti pris.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:34:25 GMT</lastBuildDate>
     <ns0:link href="https://lesfaits.info/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://lesfaits.info/assets/images/og-default.jpg</url>
       <title>Les Faits</title>
       <link>https://lesfaits.info/</link>
     </image>
+    <item>
+      <title>Cyberattaque au CHU de Bordeaux : 4 millions de patients concernés</title>
+      <link>https://lesfaits.info/articles/cyberattaque-chu-bordeaux-quatre-millions-patients-donnees-fuite.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/cyberattaque-chu-bordeaux-quatre-millions-patients-donnees-fuite.html</guid>
+      <description>Une cyberattaque contre le CHU de Bordeaux a entraîné la publication sur le dark web de données personnelles et médicales concernant près de quatre millions de personnes.</description>
+      <category>tech</category>
+      <enclosure url="https://lesfaits.info/assets/images/cyberattaque-chu-bordeaux-quatre-millions-patients-donnees-fuite.jpg" type="image/jpeg" length="0" />
+      <pubDate>Wed, 09 Dec 2026 14:34:26 GMT</pubDate>
+    </item>
     <item>
       <title>Inflation à 2,1% en France sur un an en juillet</title>
       <link>https://lesfaits.info/articles/inflation-france-juillet-2026.html</link>
@@ -182,15 +191,6 @@
       <category>science</category>
       <enclosure url="https://lesfaits.info/assets/images/fusions-trous-noirs-nouvelle-ere-astronomie.jpg" type="image/jpeg" length="0" />
       <pubDate>Wed, 29 Jul 2026 03:40:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bételgeuse : une équipe internationale découvre un compagnon stellaire proche</title>
-      <link>https://lesfaits.info/articles/betelgeuse-etoile-geante-rouge-compagnon-stellaire.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/betelgeuse-etoile-geante-rouge-compagnon-stellaire.html</guid>
-      <description>Une collaboration internationale suggère que Bételgeuse, la supergéante rouge la plus connue, pourrait avoir un compagnon stellaire proche. Les recherches existantes sur Bételgeuse se sont concentrées sur son évolution et sa luminosité, mais cette nouvelle découverte remet en question les hypothèses précédentes. Cependant, les chercheurs restent prudents et prévoient des observations de confirmation pour valider cette découverte.</description>
-      <category>science</category>
-      <enclosure url="https://lesfaits.info/assets/images/betelgeuse-etoile-geante-rouge-compagnon-stellaire.jpg" type="image/jpeg" length="0" />
-      <pubDate>Tue, 28 Jul 2026 15:02:46 GMT</pubDate>
     </item>
   </channel>
 </rss>
