@@ -1,5 +1,20 @@
 [
   {
+    "slug": "alcoometre-2-3-millions-questionnaires-six-ans",
+    "titre": "Alcoomètre : 2,3 millions de questionnaires en six ans",
+    "categorie": "sante",
+    "nb_sources": 4,
+    "nb_mots": 221,
+    "format": "breve",
+    "date": "15 décembre 2026, 06h01",
+    "resume": [
+      "Santé publique France publie le bilan de six années d'utilisation de l'Alcoomètre, outil d'autoévaluation en ligne ayant enregistré 2,3 millions de questionnaires complets entre 2019 et 2024."
+    ],
+    "image_keyword": "alcohol assessment tool",
+    "statut_verification": "corrige_automatiquement",
+    "date_iso": "2026-12-15T06:01:20+01:00"
+  },
+  {
     "slug": "france-vaccins-deploiement-100-millions-euros-recherche-vaccinale",
     "titre": "France Vaccins déploie 100 millions d’euros pour accélérer la recherche vaccinale",
     "categorie": "sante",
