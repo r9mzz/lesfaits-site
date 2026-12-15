@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Faits, page de test</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0d1020;--mute:#5f6478;--bleu:#2b48f5;--tray:#f1f2f7;--line:#0d10201a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-.015em;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+button{font:inherit;letter-spacing:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}a{color:inherit;text-decoration:none}ul,ol{list-style:none;padding:0}
+:focus-visible{outline:2px solid var(--bleu);outline-offset:3px}.ciel :focus-visible{outline-color:#fff}
+.i{width:20px;height:20px;flex:none;display:block}.w{width:min(1160px,100% - 48px);margin:auto}
+h1,h2{font-weight:500;letter-spacing:-.05em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(29px,3vw,40px)}h2 span{display:block;color:#80859a}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:48px;padding:0 20px;border-radius:99px;font-weight:600;white-space:nowrap;transition:background .2s,transform .2s}.btn:active{transform:scale(.98)}
+.bleu{background:var(--bleu);color:#fff}.bleu:hover{background:#1b36da}.blanc{background:#fff;color:var(--ink)}.blanc:hover{background:#e6eaff}
+.logo{font-weight:800;font-size:23px;letter-spacing:-.06em}.logo i{font-style:normal;color:#7f95ff}
+
+/* le ciel */
+.ciel{position:relative;isolation:isolate;color:#fff;background:#060a1f;overflow:hidden}
+.ciel::before,.ciel::after{content:"";position:absolute;inset:0;z-index:-2}
+.ciel::before{background:linear-gradient(#060a1f 0 26%,#101f7c 52%,#2b48f5 72%,#8ea3ff 87%,#fff 100%)}
+.ciel::after{background:linear-gradient(#0a1238 0 12%,#1b2fb4 38%,#3f5cff 58%,#b3c1ff 80%,#fff 97%);opacity:var(--jour,0);transition:opacity .9s}
+.ciel canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+nav ul{display:flex;gap:4px}nav li a{display:flex;align-items:center;height:44px;padding:0 14px;border-radius:99px;color:#d5dcff;font-weight:500;font-size:15px}nav li a:hover{background:#ffffff1c;color:#fff}
+nav .btn{height:44px;font-size:15px}
+.intro{text-align:center;padding:34px 0 30px}.intro h1{font-size:clamp(33px,3.3vw,46px)}.intro p{color:#cfd7ff;font-size:17px;margin:12px auto 0;max-width:34em;text-wrap:balance}
+
+/* le paquet de brèves */
+.paquet{position:relative;height:430px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.carte{position:absolute;left:50%;top:0;width:min(620px,100% - 28px);height:100%;margin:0;translate:-50% 0;padding:8px;border-radius:32px;background:#ffffff6b;backdrop-filter:blur(14px);color:var(--ink);
+ transform:translateX(calc(var(--o)*96%)) scale(calc(1 - var(--a)*.12));opacity:var(--v);transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .4s;display:flex;flex-direction:column}
+.carte:not(.ici){cursor:pointer}.carte:not(.ici)>*{pointer-events:none}.carte.loin{visibility:hidden}
+.page{flex:1;background:#fff;border-radius:25px;padding:24px 28px 22px;display:flex;flex-direction:column;min-height:0;position:relative}
+.haut{display:flex;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px;border-radius:99px;font-weight:600;font-size:14px}.tag .i{width:18px;height:18px}
+.tech{background:#e9ecff;color:#2740d8}.sante{background:#ffe9ee;color:#b5224a}.economie{background:#e2f6ea;color:#14713f}.science{background:#f1e9ff;color:#6a34c4}
+.carte h2{font-size:29px;margin-top:20px;max-width:17em}.chif{margin-top:auto;display:flex;align-items:flex-end;gap:24px}
+.chif b{font-weight:400;font-size:60px;line-height:.9;letter-spacing:-.075em;white-space:nowrap}.chif span{font-size:14px;color:var(--mute);line-height:1.35;padding-bottom:3px}
+.carte .txt{font-size:17px;line-height:1.48;color:#2c3044;margin-top:18px;text-wrap:pretty}
+.bas{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 4px 0}
+.srcs{display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;border-radius:99px;background:#fff;font-weight:600;font-size:15px;transition:background .2s}.srcs:hover{background:#e6eaff}.srcs .i{color:var(--bleu)}
+.lus{font-size:14px;color:var(--ink);padding-right:12px;font-weight:500}
+.dos{display:none}.ouv .recto{display:none}.ouv .dos{display:flex;flex-direction:column;flex:1;min-height:0}.dos h3{font-size:20px;font-weight:600;letter-spacing:-.04em;margin:18px 0 10px}
+.dos ul{overflow:auto;margin:0 -10px;min-height:0}.dos a{display:grid;grid-template-columns:40px 1fr 20px;gap:13px;align-items:center;padding:10px;border-radius:16px}.dos a:hover{background:var(--tray)}
+.dos em{font-style:normal;width:40px;height:40px;border-radius:12px;background:var(--tray);display:grid;place-items:center;font-weight:700;font-size:14px}.dos b{display:block;font-weight:600}.dos a span{display:block;color:var(--mute);font-size:14px;line-height:1.35}.dos a .i{color:#80859a}
+.fin .page{align-items:center;justify-content:center;text-align:center}.fin h2{margin:16px 0 8px}.fin p{color:var(--mute);margin-bottom:22px;max-width:26em}.fin .page>.i{width:52px;height:52px;color:var(--bleu)}.fin .srcs{margin:auto}.fin .bas{justify-content:center}
+.barre{display:flex;align-items:center;justify-content:center;gap:16px;padding:22px 0 0}
+.rond{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 20px #1b2fb433}.rond:hover{background:#e6eaff}.rond[disabled]{opacity:.45;cursor:default}
+.pts{display:flex;gap:5px}.pts button{width:34px;height:44px;display:grid;place-items:center}.pts button::before{content:"";width:100%;height:5px;border-radius:9px;background:#0d102038;transition:background .3s}.pts .lu::before{background:var(--ink)}
+.faits{color:var(--ink);text-align:center;padding:22px 20px 46px;font-size:15px;font-weight:500;text-wrap:balance}
+
+section{padding:88px 0 0}
+/* la preuve */
+.preuve{display:grid;grid-template-columns:1.1fr 1fr;gap:8px;padding:8px;border-radius:32px;background:var(--tray);margin-top:34px}
+.preuve>div{background:#fff;border-radius:25px;padding:32px;min-height:330px}
+.phrase{font-size:clamp(21px,2vw,26px);line-height:1.5;letter-spacing:-.035em;margin-top:24px}
+.phrase [role=button]{border-radius:8px;padding:1px 7px;margin:0 -2px;background:#e9ecff;color:#2740d8;font-weight:500;cursor:pointer;transition:.2s;-webkit-box-decoration-break:clone;box-decoration-break:clone}.phrase [role=button]:hover{background:#d5dcff}.phrase [aria-pressed=true]{background:var(--bleu);color:#fff}
+.note{color:var(--mute);font-size:14px;margin-top:22px}
+.acc{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px 0 9px;border-radius:99px;background:#e2f6ea;color:#14713f;font-weight:600;font-size:14px}.acc .i{width:18px;height:18px}
+#src li{padding:18px 0;border-bottom:1px solid var(--line)}#src li:last-child{border:0;padding-bottom:0}#src b{font-weight:600;font-size:17px}#src p{color:#3b4056;margin:3px 0 6px}#src a{display:inline-flex;align-items:center;gap:6px;min-height:32px;color:var(--bleu);font-weight:600;font-size:15px}#src a .i{width:17px;height:17px}
+
+/* la liste */
+.tete{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.filtres{display:flex;gap:6px;flex-wrap:wrap}.filtres button{height:44px;padding:0 16px;border-radius:99px;background:var(--tray);font-weight:500;font-size:15px}.filtres button:hover{background:#e3e6f0}.filtres [aria-pressed=true]{background:var(--ink);color:#fff}
+.liste{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.liste button{display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:16px;align-items:center;width:100%;text-align:left;padding:17px 0;border-top:1px solid var(--line);height:100%}
+.liste .ic{width:48px;height:48px;border-radius:15px;display:grid;place-items:center}.liste .ic .i{width:24px;height:24px}.liste b{display:block;font-weight:600;font-size:18px;line-height:1.28;letter-spacing:-.035em;text-wrap:balance}.liste button:hover b{color:var(--bleu)}.liste span span{color:var(--mute);font-size:14px}.liste button>.i{color:#9a9eb0}
+
+/* corrections */
+.cor{display:grid;grid-template-columns:1fr 1.6fr;gap:24px 48px}.cor>div p{color:var(--mute);margin-top:10px}.cor li{border-top:1px solid var(--line);padding:18px 0}.cor b{font-weight:600}.cor del{color:var(--mute)}
+#acc{font-weight:600;color:var(--mute);font-size:15px}
+
+.abo{position:relative;isolation:isolate;overflow:hidden;margin:88px 12px 0;border-radius:32px;background:linear-gradient(#060a1f,#1b2fb4 55%,#4e69ff 85%,#a9b8ff);color:#fff;text-align:center;padding:84px 20px 90px}.abo canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.abo p{color:#dbe1ff;margin:12px auto 26px;max-width:30em;font-size:17px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:30px 0 38px;color:var(--mute);font-size:14px}footer div{display:flex;gap:20px;flex-wrap:wrap}footer a{padding:6px 0}footer a:hover{color:var(--ink)}
+@media(max-width:820px){.w{width:calc(100% - 32px)}nav ul{display:none}nav{padding:14px 0}.intro{padding:20px 0 22px}.intro p{font-size:16px}
+ .paquet{height:452px}.page{padding:20px 20px 20px}.carte h2{font-size:25px;margin-top:16px}.chif b{font-size:50px}.chif{gap:16px}.carte .txt{font-size:16px;margin-top:14px}.pts button{width:26px}.barre{gap:12px}.faits{font-size:14px;padding-bottom:36px}
+ section{padding-top:68px}.preuve,.liste,.cor{grid-template-columns:minmax(0,1fr)}.preuve>div{padding:24px;min-height:0}#srcbox{min-height:350px!important}.abo{margin-top:68px;padding:64px 20px 70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow-square-out" viewBox="0 0 256 256" fill="currentColor"><path d="M184,80V208a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H176A8,8,0,0,1,184,80Z" opacity=".35"/><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></symbol><symbol id="caret-left" viewBox="0 0 256 256" fill="currentColor"><path d="M160,48V208L80,128Z" opacity=".35"/><path d="M163.06,40.61a8,8,0,0,0-8.72,1.73l-80,80a8,8,0,0,0,0,11.32l80,80A8,8,0,0,0,168,208V48A8,8,0,0,0,163.06,40.61ZM152,188.69,91.31,128,152,67.31Z"/></symbol><symbol id="caret-right" viewBox="0 0 256 256" fill="currentColor"><path d="M176,128,96,208V48Z" opacity=".35"/><path d="M181.66,122.34l-80-80A8,8,0,0,0,88,48V208a8,8,0,0,0,13.66,5.66l80-80A8,8,0,0,0,181.66,122.34ZM104,188.69V67.31L164.69,128Z"/></symbol><symbol id="coins" viewBox="0 0 256 256" fill="currentColor"><path d="M240,132c0,19.88-35.82,36-80,36-19.6,0-37.56-3.17-51.47-8.44h0C146.76,156.85,176,142,176,124V96.72h0C212.52,100.06,240,114.58,240,132ZM176,84c0-19.88-35.82-36-80-36S16,64.12,16,84s35.82,36,80,36S176,103.88,176,84Z" opacity=".35"/><path d="M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z"/></symbol><symbol id="cpu" viewBox="0 0 256 256" fill="currentColor"><path d="M200,48H56a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H200a8,8,0,0,0,8-8V56A8,8,0,0,0,200,48ZM152,152H104V104h48Z" opacity=".35"/><path d="M152,96H104a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V104A8,8,0,0,0,152,96Zm-8,48H112V112h32Zm88,0H216V112h16a8,8,0,0,0,0-16H216V56a16,16,0,0,0-16-16H160V24a8,8,0,0,0-16,0V40H112V24a8,8,0,0,0-16,0V40H56A16,16,0,0,0,40,56V96H24a8,8,0,0,0,0,16H40v32H24a8,8,0,0,0,0,16H40v40a16,16,0,0,0,16,16H96v16a8,8,0,0,0,16,0V216h32v16a8,8,0,0,0,16,0V216h40a16,16,0,0,0,16-16V160h16a8,8,0,0,0,0-16Zm-32,56H56V56H200v95.87s0,.09,0,.13,0,.09,0,.13V200Z"/></symbol><symbol id="heartbeat" viewBox="0 0 256 256" fill="currentColor"><path d="M232,102c0,66-104,122-104,122S24,168,24,102A54,54,0,0,1,78,48c22.59,0,41.94,12.31,50,32,8.06-19.69,27.41-32,50-32A54,54,0,0,1,232,102Z" opacity=".35"/><path d="M72,144H32a8,8,0,0,1,0-16H67.72l13.62-20.44a8,8,0,0,1,13.32,0l25.34,38,9.34-14A8,8,0,0,1,136,128h24a8,8,0,0,1,0,16H140.28l-13.62,20.44a8,8,0,0,1-13.32,0L88,126.42l-9.34,14A8,8,0,0,1,72,144ZM178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,.75,0,1.5,0,2.25a8,8,0,1,0,16-.5c0-.58,0-1.17,0-1.75A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46c0,53.61-77.76,102.15-96,112.8-10.83-6.31-42.63-26-66.68-52.21a8,8,0,1,0-11.8,10.82c31.17,34,72.93,56.68,74.69,57.63a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40Z"/></symbol><symbol id="planet" viewBox="0 0 256 256" fill="currentColor"><path d="M216,128a88,88,0,1,1-88-88A88,88,0,0,1,216,128Z" opacity=".35"/><path d="M245.11,60.68c-7.65-13.19-27.84-16.16-58.5-8.66A95.93,95.93,0,0,0,32,128a98,98,0,0,0,.78,12.31C5.09,169,5.49,186,10.9,195.32,16,204.16,26.64,208,40.64,208a124.11,124.11,0,0,0,28.79-4A95.93,95.93,0,0,0,224,128a97.08,97.08,0,0,0-.77-12.25c12.5-13,20.82-25.35,23.65-35.92C248.83,72.51,248.24,66.07,245.11,60.68ZM128,48a80.11,80.11,0,0,1,78,62.2c-17.06,16.06-40.15,32.53-62.07,45.13C116.38,171.14,92.48,181,73.42,186.4A79.94,79.94,0,0,1,128,48ZM24.74,187.29c-1.46-2.51-.65-7.24,2.22-13a79.05,79.05,0,0,1,10.29-15.05,96,96,0,0,0,18,31.32C38,193.46,27.24,191.61,24.74,187.29ZM128,208a79.45,79.45,0,0,1-38.56-9.94,370,370,0,0,0,62.43-28.86c21.58-12.39,40.68-25.82,56.07-39.08A80.07,80.07,0,0,1,128,208ZM231.42,75.69c-1.7,6.31-6.19,13.53-12.63,21.13a95.69,95.69,0,0,0-18-31.35c14.21-2.35,27.37-2.17,30.5,3.24C232.19,70.28,232.24,72.63,231.42,75.69Z"/></symbol></svg>
+<header class="ciel" id="haut"><canvas id="soleil" aria-hidden="true"></canvas>
+ <div class="w"><nav aria-label="Principale"><a class="logo" href="#haut" aria-label="Les Faits, accueil">lesfaits<i>.</i></a><ul><li><a href="#preuve">La preuve</a></li><li><a href="#breves">Les brèves</a></li><li><a href="https://lesfaits.info/methode.html">La méthode</a></li></ul><a class="btn blanc" href="https://lesfaits.info/#newsletter">S’abonner</a></nav>
+ <div class="intro"><h1>L’actu en une minute, sources comprises.</h1><p>Six brèves à faire défiler. Chacune s’ouvre sur ses sources.</p></div></div>
+ <div class="paquet" id="paquet" role="group" aria-roledescription="carrousel" aria-label="Les brèves" tabindex="0"></div>
+ <div class="barre"><button class="rond" id="av" aria-label="Brève précédente"><svg class="i"><use href="#caret-left"/></svg></button><div class="pts" id="pts"></div><button class="rond" id="ap" aria-label="Brève suivante"><svg class="i"><use href="#caret-right"/></svg></button></div>
+ <p class="faits">Écrit par une IA, à partir de sources que vous pouvez ouvrir. Sans publicité.</p>
+ <p id="dit" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+</header>
+<main>
+<section id="preuve"><div class="w"><h2>Touchez un passage pour voir d’où il vient</h2>
+ <div class="preuve"><div><span class="tag tech">Tech</span><p class="phrase" id="phrase">Selon OpenAI, une requête moyenne sur ChatGPT consomme <span role="button" tabindex="0" data-p="0" aria-pressed="true">2,9 wattheures d’électricité</span> et <span role="button" tabindex="0" data-p="1" aria-pressed="false">environ 1 millilitre d’eau</span> pour refroidir les serveurs. L’étude <span role="button" tabindex="0" data-p="2" aria-pressed="false">ne compte pas l’entraînement des modèles</span>.</p><p class="note">Sources relues le 15 décembre 2026.</p></div>
+ <div id="srcbox" aria-live="polite"><b id="acc"></b><ul id="src"></ul></div></div></div></section>
+<section id="breves"><div class="w"><div class="tete"><h2>Toutes les brèves</h2><div class="filtres" id="filtres" role="group" aria-label="Rubriques"></div></div><ul class="liste" id="liste"></ul></div></section>
+<section id="corrections"><div class="w cor"><div><h2>On s’est trompés</h2><p>Ce qui a changé dans ces brèves le 15 décembre.</p></div><ul>
+ <li><b>ChatGPT</b><p><del>12 millilitres d’eau pour le refroidissement direct des serveurs.</del></p><p>Environ 1 millilitre. Les 11 autres servent à produire l’électricité.</p></li>
+ <li><b>Fisc</b><p><del>Les identifiants et mots de passe n’auraient pas été compromis.</del></p><p>C’est vrai pour les contribuables, pas pour les agents : leurs mots de passe ont été volés.</p></li>
+ <li><b>Vaccins</b><p><del>Huit projets de candidats vaccins.</del></p><p>Huit projets, dont certains sont des solutions techniques.</p></li></ul></div></section>
+<div class="abo"><canvas id="soleil2" aria-hidden="true"></canvas><h2>Les brèves par mail</h2><p>Le matin, le soir ou les deux. C’est gratuit.</p><a class="btn blanc" href="https://lesfaits.info/#newsletter">S’abonner</a></div>
+</main>
+<footer class="w"><span>Page de test, 15 décembre 2026</span><div><a href="https://lesfaits.info/a-propos.html">À propos</a><a href="https://lesfaits.info/corrections.html">Corrections</a><a href="https://lesfaits.info/mentions-legales.html">Mentions légales</a></div></footer>
+<script>
+const $=s=>document.querySelector(s),ic=n=>`<svg class="i"><use href="#${n}"/></svg>`,calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R={tech:['Tech','cpu'],sante:['Santé','heartbeat'],economie:['Économie','coins'],science:['Science','planet']};
+/* rubrique, date, titre, grand chiffre, légende, texte, sources [nom, sigle, ce qu'on y trouve, lien] */
+const B=[
+['tech','15 déc.','OpenAI chiffre la consommation de ChatGPT','2,9 Wh','d’électricité pour\nune requête moyenne','Il faut aussi environ 1 millilitre d’eau pour refroidir les serveurs, selon l’entreprise. L’entraînement des modèles n’est pas compté.',[['Sciences et Avenir','SA','Électricité, eau et limites de l’étude','https://www.sciencesetavenir.fr/nature-environnement/openai-leve-le-voile-sur-l-impact-de-chatgpt-sans-reveler-sa-consommation-totale_196768'],['Les Numériques','LN','Moyenne, médiane et eau indirecte','https://www.lesnumeriques.com/societe-numerique/pourquoi-les-chiffres-de-consommation-d-eau-de-chatgpt-sont-trompeurs-n269480.html']]],
+['sante','14 déc.','France Vaccins lance ses premiers projets','100 M€','sur quatre ans','Le programme prépare la réponse aux maladies infectieuses émergentes. Huit projets y sont inscrits, candidats vaccins ou solutions techniques.',[['Inserm','IN','Budget, durée et huit projets','https://presse.inserm.fr/annonce-du-deploiement-complet-du-programme-france-vaccins-un-programme-ambitieux-pour-une-reponse-francaise-aux-futures-crises-sanitaires/73655/'],['Gouvernement','GV','L’annonce officielle','https://www.info.gouv.fr/actualite/france-vaccins-100-millions-d-euros-pour-accelerer-la-recherche-vaccinale']]],
+['economie','14 déc.','L’Union européenne va taxer le vapotage','2028','entrée en vigueur\nen juillet','À terme, le minimum sera de 30 % du prix de vente moyen ou 36 centimes par millilitre, pour les liquides avec nicotine.',[['La Croix','LC','Taux, calendrier et seuils d’achat','https://www.la-croix.com/economie/fiscalite-du-tabac-le-vapotage-et-les-sachets-de-nicotine-bientot-taxes-dans-toute-l-ue-20261211'],['Le Monde','LM','La décision des États membres','https://www.lemonde.fr/societe/article/2026/12/11/l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-instaure-sur-le-vapotage-et-d-autres-produits-nicotiniques-a-partir-de-juillet-2028_6820705_3224.html']]],
+['sante','13 déc.','Lipœdème : on ne sait pas combien de femmes sont touchées','1 sur 10','le chiffre qui circule\nn’est pas démontré','Les estimations vont de moins de 1 % à 12 % selon les études, rappelle l’Inserm. Aucun test ne suffit, à lui seul, à poser le diagnostic.',[['Inserm','IN','Neuf idées reçues passées en revue','https://presse.inserm.fr/canal-detox/lipoedeme-neuf-idees-recues-passees-au-crible/'],['PubMed Central','PM','Revue scientifique de 2025, en anglais','https://pmc.ncbi.nlm.nih.gov/articles/PMC12404891/']]],
+['science','11 déc.','Gaia livre son quatrième catalogue du ciel','2,8 Md','d’objets célestes\nrecensés','Publié le 2 décembre, il couvre 66 mois d’observations. L’Agence spatiale européenne annonce aussi 23 trous noirs dormants de plus.',[['Savoir','SV','Période, volume et trous noirs','https://actualites.savoir.fr/gaia-dr4-catalogue-2-8-milliards-objets-esa/'],['Sciences et Avenir','SA','Le catalogue expliqué','https://www.sciencesetavenir.fr/espace/voie-lactee/mission-gaia-de-nouvelles-donnees-sans-precedent-decrivant-la-voie-lactee-avec-la-dr4_196670']]],
+['tech','10 déc.','La CNIL met le fisc en demeure','6 mois','pour se mettre\nen conformité','Cet été, les données de plus d’un million de particuliers et de professionnels ont été volées. L’attaquant avait récupéré des mots de passe d’agents.',[['Franceinfo','FI','Délai, manquements et méthode','https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html'],['20 Minutes','20','La suite possible de la procédure','https://www.20minutes.fr/societe/4269111-20261210-apres-piratage-fisc-cnil-met-demeure-ministere-resoudre-manquements-securite']]]];
+const N=B.length,P=$('#paquet');let k=0;
+P.innerHTML=B.map((b,i)=>{const h=`<div class="haut"><span class="tag ${b[0]}">${R[b[0]][0]}</span><span>${b[1]}</span></div>`;
+ return `<article class="carte" data-i="${i}" aria-label="${i+1} sur ${N}"><div class="page recto">${h}<h2>${b[2]}</h2><div class="chif"><b>${b[3]}</b><span>${b[4].replace('\n','<br>')}</span></div><p class="txt">${b[5]}</p></div>
+ <div class="page dos">${h}<h3>D’où ça vient</h3><ul>${b[6].map(s=>`<li><a href="${s[3]}" target="_blank" rel="noopener"><em>${s[1]}</em><span><b>${s[0]}</b><span>${s[2]}</span></span>${ic('arrow-square-out')}</a></li>`).join('')}</ul></div>
+ <div class="bas"><button class="srcs" aria-expanded="false"><span>Voir les sources</span></button><span class="lus">${i+1} sur ${N}</span></div></article>`}).join('')+
+ `<article class="carte fin" data-i="${N}" aria-label="Fin de l’édition"><div class="page"><h2>Vous êtes à jour</h2><p>C’était la dernière brève. Les prochaines peuvent arriver par mail, le matin ou le soir.</p><a class="btn bleu" href="https://lesfaits.info/#newsletter">S’abonner</a></div><div class="bas"><button class="srcs" id="re">Revoir les brèves</button></div></article>`;
+const C=[...P.children];$('#pts').innerHTML=B.map((b,i)=>`<button aria-label="Brève ${i+1}"></button>`).join('');
+function va(n,dit=true){k=Math.max(0,Math.min(N,n));C.forEach((c,i)=>{const o=i-k,a=Math.abs(o);c.style.setProperty('--o',o);c.style.setProperty('--a',Math.min(a,2));c.style.setProperty('--v',a===0?1:a===1?.62:0);c.classList.toggle('ici',!o);c.classList.toggle('loin',a>1);c.inert=!!o&&a>1;c.querySelectorAll('a,button').forEach(e=>e.tabIndex=o?-1:0);if(o)ouvre(c,false)});
+ [...$('#pts').children].forEach((p,i)=>{p.classList.toggle('lu',i<=k);p.toggleAttribute('aria-current',i===k)});$('#av').disabled=!k;$('#ap').disabled=k===N;$('.ciel').style.setProperty('--jour',k/N);cible=k/N;leve();if(dit)$('#dit').textContent=k<N?B[k][2]:'Vous êtes à jour.'}
+function ouvre(c,o){const b=c.querySelector('.srcs[aria-expanded]');if(!b)return;c.classList.toggle('ouv',o);b.setAttribute('aria-expanded',o);b.querySelector('span').textContent=o?'Revenir à la brève':'Voir les sources'}
+let x0=null,glisse=false;
+P.addEventListener('pointerdown',e=>{x0=e.clientX;glisse=false});
+addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>45){glisse=true;va(k+(d<0?1:-1))}});addEventListener('pointercancel',()=>x0=null);
+P.addEventListener('dragstart',e=>e.preventDefault());
+P.addEventListener('click',e=>{if(glisse){glisse=false;e.preventDefault();return}const c=e.target.closest('.carte');if(!c)return;if(+c.dataset.i!==k)return va(+c.dataset.i);const b=e.target.closest('.srcs');if(b&&b.id==='re')return va(0);if(b)ouvre(c,!c.classList.contains('ouv'))});
+P.addEventListener('keydown',e=>{if(e.key==='ArrowRight')va(k+1);else if(e.key==='ArrowLeft')va(k-1);else return;e.preventDefault()});
+$('#av').onclick=()=>va(k-1);$('#ap').onclick=()=>va(k+1);$('#pts').onclick=e=>{const i=[...$('#pts').children].indexOf(e.target.closest('button'));if(i>=0)va(i)};
+
+/* le soleil en trame d'imprimerie : il se lève à mesure qu'on lit */
+let cible=0,pos=0,enCours=false;
+function trame(c,f){const x=c.getContext('2d'),D=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;if(c.width!==w*D||c.height!==h*D){c.width=w*D;c.height=h*D}x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,w,h);x.fillStyle='#fff';x.beginPath();
+ const s=w<700?8:10,{cx,cy,r,hz,tx,ty,ta,tb}=f(w,h);let l=0;for(let y=0;y<h;y+=s/2,l++)for(let q=(l%2)*s/2;q<w;q+=s){const d=Math.hypot(q-cx,y-cy);let v=d<r?.5+.42*(1-d/r):.46*Math.exp(-(d-r)/(r*.42));v*=Math.min(1,y/(h*.17))*(y>hz?Math.max(0,1-(y-hz)/(h*.16)):1);const e=Math.hypot((q-tx)/ta,(y-ty)/tb);v*=Math.min(1,Math.max(0,(e-.82)/.5));const a=v*s*.5;if(a>.35){x.moveTo(q+a,y);x.arc(q,y,a,0,6.283)}}
+ x.globalAlpha=.5;x.fill();x.globalAlpha=1}
+const ciel=()=>trame($('#soleil'),(w,h)=>({cx:w/2,cy:h*(.86-.36*pos),r:Math.min(w*.44,470)*(.8+.2*pos),hz:h*.74,tx:w/2,ty:w<820?150:166,ta:Math.min(w*.55,470),tb:w<820?100:64}));
+function leve(){if(calme){pos=cible;return ciel()}if(enCours)return;enCours=true;const p=()=>{pos+=(cible-pos)*.11;if(Math.abs(cible-pos)<.002){pos=cible;enCours=false}ciel();if(enCours)requestAnimationFrame(p)};requestAnimationFrame(p)}
+const tout=()=>{ciel();trame($('#soleil2'),(w,h)=>({cx:w/2,cy:h*1.02,r:Math.min(w*.4,330),hz:h*2,tx:w/2,ty:h*.45,ta:Math.min(w*.6,400),tb:h*.34}))};
+new ResizeObserver(tout).observe($('.ciel'));va(0,false);tout();
+
+/* la preuve */
+const SA=B[0][6][0],LN=B[0][6][1];
+const V=[[[SA,'Donne la même valeur, et précise que la moitié des requêtes consomment bien moins : 0,33 wattheure au plus.'],[LN,'Donne la même valeur, environ deux minutes de télévision.']],
+[[SA,'Écrit « près d’un millilitre » pour les serveurs, plus 11 millilitres pour produire l’électricité aux États-Unis.'],[LN,'Écrit 0,97 millilitre, et ajoute la même eau indirecte à part.']],
+[[SA,'Liste ce qui manque : l’entraînement, la fabrication des puces et la construction des centres de données.'],[LN,'Confirme que ces données ne sont pas complètes.']]];
+function preuve(i){$('#acc').textContent='Deux sources disent la même chose';$('#src').innerHTML=V[i].map(([s,t])=>`<li><b>${s[0]}</b><p>${t}</p><a href="${s[3]}" target="_blank" rel="noopener">Ouvrir l’article ${ic('arrow-square-out')}</a></li>`).join('');document.querySelectorAll('#phrase [role=button]').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+const montre=e=>{const b=e.target.closest('[role=button]');if(b){e.preventDefault();preuve(+b.dataset.p)}};$('#phrase').onclick=montre;$('#phrase').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')montre(e)};preuve(0);
+
+/* la liste */
+let fil='';function liste(){$('#filtres').innerHTML=[['','Toutes'],...Object.entries(R).map(([a,b])=>[a,b[0]])].map(([a,b])=>`<button data-f="${a}" aria-pressed="${a===fil}">${b}</button>`).join('');
+ $('#liste').innerHTML=B.map((b,i)=>fil&&b[0]!==fil?'':`<li><button data-i="${i}"><span><b>${b[2]}</b><span>${R[b[0]][0]}, ${b[1]}</span></span>${ic('caret-right')}</button></li>`).join('')}
+$('#filtres').onclick=e=>{const b=e.target.closest('button');if(!b)return;fil=b.dataset.f;liste();$(`#filtres [data-f="${fil}"]`).focus()};
+$('#liste').onclick=e=>{const b=e.target.closest('button');if(!b)return;va(+b.dataset.i);P.scrollIntoView({block:'center',behavior:calme?'auto':'smooth'});P.focus({preventScroll:true})};liste();
+</script>
+</body>
+</html>
