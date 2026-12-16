@@ -99845,5 +99845,539 @@
     "n_sources_trouvees": 8,
     "n_sources_pertinentes": 5,
     "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "generations-futures-denonce-pollution-eau-sous-estimee",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T16:37:42",
+    "angle_insuffisant": true,
+    "raison": "Aucune phrase des faits ne lie un événement daté récent (publication du rapport de Générations Futures) à une donnée chiffrée ou nommée qui lui est propre. Le texte cite un rapport de 2019 et des données 2007-2012 sans indiquer ce qui vient de se passer.",
+    "article_type": "breve",
+    "titre": "Générations Futures dénonce une pollution de l'eau sous-estimée",
+    "n_sources": 4,
+    "n_mots": 132,
+    "titre_rss": "Pesticides : une part de la pollution de l'eau camouflée, selon un rapport",
+    "matiere_faits_distincts": 1859,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "rapport"
+  },
+  {
+    "slug": "maroc-ue-label-made-in-europe-voitures-usines-tanger-kenitra",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T16:55:45",
+    "tentative": 1,
+    "angle_insuffisant": true,
+    "raison": "Aucune phrase dans les faits ne lie un événement récent daté à une donnée chiffrée ou nommée propre à cet événement. Le titre annonce un examen UE du label \"made in Europe\" pour les voitures marocaines, mais les faits ne mentionnent ni date, ni instance, ni avancement de cet examen ; ils se bornent à citer un entretien d'économiste et un article du Monde de septembre 2024 sur le rôle de porte d'entrée de la Chine, sans fait déclencheur actuel.",
+    "article_type": "breve",
+    "titre": "Maroc : l'UE examine l'accès au label \"made in Europe\" pour les voitures produites localement",
+    "n_sources": 3,
+    "n_mots": 154,
+    "titre_rss": "Abdelmalek Alaoui, économiste marocain : \"Le procès fait au Maroc sur son partenariat avec la Chine est injuste, mal documenté\"",
+    "matiere_faits_distincts": 1524,
+    "matiere_redondance": 0.01,
+    "matiere_donnees_chiffrees": 2,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 3,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "nvidia-perd-2900-milliards-capitalisation-boursiere-depuis-octobre",
+    "statut": "corrige_automatiquement",
+    "date": "2026-12-16T17:00:43",
+    "problemes_initiaux": 6,
+    "tentatives": 2,
+    "problemes_residuels_style": 4,
+    "rapport_initial": {
+      "conforme": false,
+      "sujet_sensible": false,
+      "sujet_sensible_raison": "",
+      "angle_insuffisant": false,
+      "angle_insuffisant_raison": "",
+      "nature_contenu": "actualite_factuelle",
+      "problemes": [
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "fait_tranche_arbitrairement",
+          "phrase_exacte": "Le conseil d'administration a réintégré Jensen Huang le 23 novembre après sa démission du 12 novembre, provoquant une hausse temporaire de 31 % ensuite effacée.",
+          "explication": "Aucune des trois sources autorisées ne mentionne une démission de Jensen Huang le 12 novembre ni sa réintégration le 23 novembre ; cet événement est inventé par rapport aux sources fournies."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "fait_tranche_arbitrairement",
+          "phrase_exacte": "La SEC enquête sur les pratiques comptables du groupe et un rapport 10-Q déposé tardivement mentionne d'éventuelles amendes liées à un client non identifié.",
+          "explication": "Les sources fournies ne contiennent aucune information sur une enquête de la SEC, un rapport 10-Q tardif ou des amendes liées à un client non identifié ; ces faits sont inventés."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "fait_tranche_arbitrairement",
+          "phrase_exacte": "Des auditions au Congrès ont vu des élus des deux partis critiquer le PDG, tandis que le conseiller juridique Tim Teter a livré une version divergente de celle de Huang.",
+          "explication": "Aucune des sources autorisées ne mentionne d'auditions au Congrès, de critiques d'élus des deux partis, ni de version divergente du conseiller juridique Tim Teter ; ces éléments sont inventés."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "fait_tranche_arbitrairement",
+          "phrase_exacte": "Parallèlement, les actionnaires s'interrogent sur la rentabilité réelle des investissements massifs dans l'infrastructure d'IA.",
+          "explication": "Les sources fournies ne rapportent pas d'interrogation des actionnaires sur la rentabilité des investissements dans l'infrastructure d'IA ; cette affirmation est inventée."
+        },
+        {
+          "bloc": 2,
+          "section": "faits",
+          "type": "source_inventee",
+          "phrase_exacte": "Selon Le Figaro, Sciences et Avenir et Businessam, la capitalisation boursière de Nvidia a reculé de 2 900 milliards de dollars depuis son pic d'octobre.",
+          "explication": "La phrase attribue l'ensemble des faits qui suivent aux trois sources, or les trois sources ne confirment que la perte de capitalisation ; les autres faits (démission/réintégration, enquête SEC, auditions au Congrès, interrogations actionnaires) n'apparaissent dans aucune source autorisée."
+        },
+        {
+          "bloc": 3,
+          "section": "faits",
+          "type": "cadrage_emprunte",
+          "phrase_exacte": "Cette perte dépasse la capitalisation totale de la plupart des entreprises mondiales.",
+          "explication": "Aucune des sources ne contient cette comparaison ; elle constitue un cadrage éditorial non sourcé présenté comme un fait neutre."
+        }
+      ]
+    },
+    "article_type": "breve",
+    "titre": "Nvidia perd 2 900 milliards de dollars en capitalisation boursière depuis octobre",
+    "n_sources": 3,
+    "n_mots": 151,
+    "titre_rss": "2900 milliards de dollars de perte de capitalisation boursière: l'impressionnante chute de Nvidia",
+    "matiere_faits_distincts": 3191,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 16,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 4,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "production-agricole-france-baisse-5-7-pourcent-2026-insee",
+    "statut": "rejete_sensible",
+    "date": "2026-12-16T17:08:20",
+    "problemes_initiaux": 8,
+    "tentative": 2,
+    "bloc5": true,
+    "article_type": "breve",
+    "titre": "Production agricole en baisse de 5,7 % en 2026 selon l'Insee",
+    "n_sources": 2,
+    "n_mots": 222,
+    "titre_rss": "Production agricole : la sécheresse a fait chuter les volumes et monter les prix",
+    "matiere_faits_distincts": 1980,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 22,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 4,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "france-24-rfi-analysent-guerre-hybride-16-decembre-2026",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T17:15:32",
+    "angle_insuffisant": true,
+    "raison": "Aucune phrase dans les faits ne lie un événement précis daté récent (publication du 16/12/2026) à une donnée chiffrée ou nommée qui lui est propre ; le texte se contente d'énumérer des concepts généraux et des dates d'événements parlementaires sans information nouvelle propre au 16 décembre.",
+    "article_type": "breve",
+    "titre": "France 24 et RFI analysent la guerre hybride le 16 décembre 2026",
+    "n_sources": 5,
+    "n_mots": 137,
+    "titre_rss": "Drones, désinformation, cyberattaques... les armes de la guerre hybride",
+    "matiere_faits_distincts": 1813,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "sujet_pedagogique"
+  },
+  {
+    "slug": "sophie-adenot-appelle-europe-autonomie-spatiale-habitee",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T17:17:34",
+    "angle_insuffisant": true,
+    "raison": "Aucune phrase des faits ne lie un événement daté récent à une donnée chiffrée ou nommée qui lui est propre ; le texte rapporte des déclarations génériques sans fait déclencheur précis (date de conférence, publication, décision).",
+    "article_type": "breve",
+    "titre": "Sophie Adenot appelle l'Europe à l'autonomie spatiale habitée",
+    "n_sources": 2,
+    "n_mots": 163,
+    "titre_rss": "Face aux mutations du secteur spatial, Sophie Adenot appelle l'Europe à prendre son envol",
+    "matiere_faits_distincts": 1352,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 5,
+    "nature_contenu": "declaration"
+  },
+  {
+    "slug": "armee-terre-unite-robotisee-2027-programme-pendragon",
+    "statut": "rejete_sensible",
+    "date": "2026-12-16T17:22:15",
+    "problemes_initiaux": 8,
+    "tentative": 2,
+    "bloc5": true,
+    "article_type": "breve",
+    "titre": "L'armée de Terre vise une unité robotisée opérationnelle en 2027",
+    "n_sources": 2,
+    "n_mots": 158,
+    "titre_rss": "L'armée fait des robots et de l'IA une priorité",
+    "matiere_faits_distincts": 2198,
+    "matiere_redondance": 0.01,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 3,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "g20-miami-trump-rejette-regulation-ia-climat-absent-communique",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T17:39:40",
+    "problemes_initiaux": 7,
+    "tentatives": 3,
+    "problemes_restants": 3,
+    "bloquants_restants": 2,
+    "bloquants_types": [
+      "chiffre_errone",
+      "incoherence_inter_sections"
+    ],
+    "bloquants_detail": [
+      {
+        "bloc": 1,
+        "type": "chiffre_errone",
+        "description": "La source La Croix indique que la trêve commerciale expire le 10 janvier 2026, et non 2027 ; l'année est erronée par rapport à la source citée.",
+        "phrase": "La trêve commerciale entre les deux puissances expire le 10 janvier 2027, précise La Croix."
+      },
+      {
+        "bloc": 1,
+        "type": "incoherence_inter_sections",
+        "description": "Le chapeau (résumé) et les faits présentent l'événement comme un sommet du G20 sous présidence américaine de Donald Trump en décembre 2026, ce qui est incohérent avec la réalité institutionnelle (la présidence américaine",
+        "phrase": "un sommet du G20 s'est tenu à Miami sous la présidence américaine de Donald Trump"
+      }
+    ],
+    "types_restants": [
+      "chiffre_errone",
+      "incoherence_inter_sections",
+      "cadrage_emprunte"
+    ],
+    "article_type": "breve",
+    "titre": "G20 à Miami : Trump rejette la régulation mondiale de l'IA",
+    "n_sources": 5,
+    "n_mots": 245,
+    "titre_rss": "Trump complaisant avec Poutine, pas de régulation de l’IA, silence sur le climat… Le bilan du G20",
+    "matiere_faits_distincts": 2464,
+    "matiere_redondance": 0.02,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 4,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "ird-formation-bioinformatique-maladies-infectieuses-asie-sud-est",
+    "statut": "conforme_du_premier_coup",
+    "date": "2026-12-16T22:00:58",
+    "article_type": "breve",
+    "titre": "L'IRD forme 25 chercheurs d'Asie du Sud-Est à la bioinformatique des maladies infectieuses",
+    "n_sources": 2,
+    "n_mots": 258,
+    "titre_rss": "Ecole de Formation à la Recherche \"Bioinformatics for Infectious Disease Ecology Research\"",
+    "matiere_faits_distincts": 3234,
+    "matiere_redondance": 0.02,
+    "matiere_donnees_chiffrees": 3,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "commission-europeenne-reforme-tva-agences-voyages-transport-passagers",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T22:06:53",
+    "problemes_initiaux": 6,
+    "tentatives": 3,
+    "problemes_restants": 6,
+    "bloquants_restants": 1,
+    "bloquants_types": [
+      "chiffre_errone"
+    ],
+    "bloquants_detail": [
+      {
+        "bloc": 1,
+        "type": "chiffre_errone",
+        "description": "La source [1] est datée du 16 décembre 2026 et son titre mentionne une série de mesures pour améliorer les droits des voyageurs, pas une proposition de réforme TVA pour agences de voyages le 29 novembre 2023 ; la date et",
+        "phrase": "La Commission européenne a présenté le 29 novembre 2023 une proposition législative visant à réformer les règles de TVA de l'UE applicables aux agences de voyages et aux services de transport de passagers, selon un commu"
+      }
+    ],
+    "types_restants": [
+      "chiffre_errone",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee",
+      "compteur_incoherent"
+    ],
+    "article_type": "breve",
+    "titre": "La Commission européenne propose une réforme de la TVA pour les agences de voyages",
+    "n_sources": 5,
+    "n_mots": 174,
+    "titre_rss": "La Commission présente des règles de TVA plus équitables et plus simples pour les agences de voyages et le transport de passagers*",
+    "matiere_faits_distincts": 2859,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 5,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 5,
+    "nature_contenu": "decision_officielle"
+  },
+  {
+    "slug": "booking-condamne-935-000-euros-taxe-sejour-oleron-appel",
+    "statut": "corrige_automatiquement",
+    "date": "2026-12-16T22:12:35",
+    "problemes_initiaux": 8,
+    "tentatives": 2,
+    "problemes_residuels_style": 1,
+    "rapport_initial": {
+      "conforme": false,
+      "sujet_sensible": false,
+      "sujet_sensible_raison": "",
+      "angle_insuffisant": false,
+      "angle_insuffisant_raison": "",
+      "nature_contenu": "decision_officielle",
+      "problemes": [
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "chiffre_errone",
+          "phrase_exacte": "L'amende par nuitée est passée de 1 200 à 2 000 euros, les magistrats jugeant que l'attitude de Booking relève d'une \"inertie particulièrement coupable\" et non d'une simple négligence.",
+          "explication": "Le montant de l'amende par nuitée (1 200 puis 2 000 euros) n'est mentionné dans aucune des six sources fournies ; il s'agit d'une invention chiffrée."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "chiffre_errone",
+          "phrase_exacte": "La collectivité a dû engager une procédure de six ans pour obtenir les fichiers de réservation.",
+          "explication": "La durée de six ans de la procédure n'apparaît dans aucune source ; les articles indiquent une procédure engagée en 2022 et jugée en appel fin 2026, soit environ quatre ans."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "chiffre_errone",
+          "phrase_exacte": "En novembre, le tribunal judiciaire du Havre a condamné Booking à plus de 5,4 millions d'euros pour l'agglomération de Fécamp.",
+          "explication": "Les sources fournies ne mentionnent pas cette condamnation du Havre ; le chiffre de 5,4 millions d'euros n'est corroboré par aucun extrait."
+        },
+        {
+          "bloc": 1,
+          "section": "faits",
+          "type": "fait_tranche_arbitrairement",
+          "phrase_exacte": "Me Jonathan Bellaiche, avocat de la communauté de communes, a souligné que ce régime de sanctions est désormais pleinement opérationnel après validation du Conseil constitutionnel en juillet.",
+          "explication": "Aucune source ne cite Me Bellaiche ni ne mentionne une validation du Conseil constitutionnel en juillet ; l'affirmation est présentée comme un fait établi sans source."
+        },
+        {
+          "bloc": 2,
+          "section": "faits",
+          "type": "source_inventee",
+          "phrase_exacte": "L'amende par nuitée est passée de 1 200 à 2 000 euros, les magistrats jugeant que l'attitude de Booking relève d'une \"inertie particulièrement coupable\" et non d'une simple négligence.",
+          "explication": "Cette phrase attribue des chiffres et une citation aux magistrats que aucune des six sources ne contient."
+        },
+        {
+          "bloc": 2,
+          "section": "faits",
+          "type": "source_inventee",
+          "phrase_exacte": "La collectivité a dû engager une procédure de six ans pour obtenir les fichiers de réservation.",
+          "explication": "L'information sur la durée de six ans et l'obtention des fichiers n'est présente dans aucune source autorisée."
+        },
+        {
+          "bloc": 2,
+          "section": "faits",
+          "type": "source_inventee",
+          "phrase_exacte": "Me Jonathan Bellaiche, avocat de la communauté de communes, a souligné que ce régime de sanctions est désormais pleinement opérationnel après validation du Conseil constitutionnel en juillet.",
+          "explication": "L'avocat Me Bellaiche et la référence au Conseil constitutionnel sont absents de toutes les sources fournies."
+        },
+        {
+          "bloc": 2,
+          "section": "faits",
+          "type": "source_inventee",
+          "phrase_exacte": "En novembre, le tribunal judiciaire du Havre a condamné Booking à plus de 5,4 millions d'euros pour l'agglomération de Fécamp.",
+          "explication": "Cette condamnation distincte n'est mentionnée dans aucune des six sources listées."
+        }
+      ]
+    },
+    "article_type": "breve",
+    "titre": "Booking condamné à 935 000 euros pour taxe de séjour à Oléron",
+    "n_sources": 6,
+    "n_mots": 185,
+    "titre_rss": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+    "matiere_faits_distincts": 1268,
+    "matiere_redondance": 0.22,
+    "matiere_donnees_chiffrees": 9,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 6,
+    "nature_contenu": "decision_officielle"
+  },
+  {
+    "slug": "epidemie-grippe-france-metropolitaine-corse-pre-epidemie",
+    "statut": "conforme_du_premier_coup",
+    "date": "2026-12-16T22:14:11",
+    "article_type": "breve",
+    "titre": "L'épidémie de grippe touche toute la France métropolitaine sauf la Corse",
+    "n_sources": 5,
+    "n_mots": 260,
+    "titre_rss": "L'épidémie de grippe sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées",
+    "matiere_faits_distincts": 1666,
+    "matiere_redondance": 0.27,
+    "matiere_donnees_chiffrees": 2,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 6,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "assemblee-nationale-prolonge-encadrement-loyers-deux-ans-71-communes",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T22:18:45",
+    "problemes_initiaux": 5,
+    "tentatives": 3,
+    "problemes_restants": 9,
+    "bloquants_restants": 7,
+    "bloquants_types": [
+      "chiffre_errone",
+      "chiffre_errone",
+      "chiffre_errone",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee"
+    ],
+    "bloquants_detail": [
+      {
+        "bloc": 1,
+        "type": "chiffre_errone",
+        "description": "La source Theconversation (19 novembre 2026) indique que le dispositif arrive à échéance le 23 novembre 2026, et non le 24 novembre 2026.",
+        "phrase": "L'Assemblée nationale a voté le 19 novembre 2026 la prolongation pour deux ans de l'encadrement des loyers, un dispositif expérimental issu de la loi ELAN de 2018 qui arrivait à échéance le 24 novembre 2026."
+      },
+      {
+        "bloc": 1,
+        "type": "chiffre_errone",
+        "description": "La source Theconversation indique que la proposition de loi a été adoptée par l'Assemblée nationale en première lecture, et non définitivement (le Sénat l'a adoptée le 21 octobre, mais le texte doit encore revenir devant",
+        "phrase": "La proposition de loi du député socialiste Iñaki Echaniz a été adoptée définitivement à périmètre constant, c'est-à-dire sans étendre le dispositif à de nouvelles communes au-delà des 71 déjà concernées depuis 2019."
+      },
+      {
+        "bloc": 1,
+        "type": "chiffre_errone",
+        "description": "La source Theconversation indique que le Sénat a adopté le texte le 21 octobre 2025, et non 2026.",
+        "phrase": "Selon l'article de Theconversation daté du 19 novembre 2026, le texte a été adopté par le Sénat le 21 octobre 2026 avant ce vote définitif."
+      },
+      {
+        "bloc": 2,
+        "type": "source_inventee",
+        "description": "Les informations sur la date du vote (19 novembre 2026), la durée de prolongation (deux ans), la loi d'origine (loi ELAN 2018) et la date d'échéance (24 novembre 2026) ne figurent pas dans la source Theconversation citée",
+        "phrase": "L'Assemblée nationale a voté le 19 novembre 2026 la prolongation pour deux ans de l'encadrement des loyers, un dispositif expérimental issu de la loi ELAN de 2018 qui arrivait à échéance le 24 novembre 2026."
+      },
+      {
+        "bloc": 2,
+        "type": "source_inventee",
+        "description": "Les informations sur l'adoption définitive, le périmètre constant, le nombre de 71 communes et la date de 2019 ne figurent pas dans la source Theconversation citée [1].",
+        "phrase": "La proposition de loi du député socialiste Iñaki Echaniz a été adoptée définitivement à périmètre constant, c'est-à-dire sans étendre le dispositif à de nouvelles communes au-delà des 71 déjà concernées depuis 2019."
+      },
+      {
+        "bloc": 2,
+        "type": "source_inventee",
+        "description": "La source Theconversation indique une adoption par le Sénat le 21 octobre 2025, et non 2026, et ne mentionne pas un 'vote définitif' à l'Assemblée le 19 novembre 2026.",
+        "phrase": "Selon l'article de Theconversation daté du 19 novembre 2026, le texte a été adopté par le Sénat le 21 octobre 2026 avant ce vote définitif."
+      },
+      {
+        "bloc": 2,
+        "type": "source_inventee",
+        "description": "La liste précise des 23 communes évaluées (Paris, Lille, Lyon, Villeurbanne, Est Ensemble, Plaine Commune, Montpellier, Bordeaux, Grenoble) et le chiffre de 71 communes concernées ne figurent pas dans la source Theconver",
+        "phrase": "Le même article indique que l'expérimentation mise en œuvre depuis 2019 a montré des résultats contrastés selon les territoires, avec des niveaux de conformité variables des annonces immobilières aux plafonds fixés dans "
+      }
+    ],
+    "types_restants": [
+      "chiffre_errone",
+      "chiffre_errone",
+      "chiffre_errone",
+      "fait_tranche_arbitrairement",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee",
+      "source_inventee",
+      "compteur_incoherent"
+    ],
+    "article_type": "breve",
+    "titre": "L'Assemblée nationale prolonge l'encadrement des loyers pour deux ans dans 71 communes",
+    "n_sources": 3,
+    "n_mots": 264,
+    "titre_rss": "Encadrement des loyers : un outil de régulation à l’épreuve des inégalités",
+    "matiere_faits_distincts": 631,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 0,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 6,
+    "nature_contenu": "decision_officielle"
+  },
+  {
+    "slug": "budget-2027-senateurs-quittent-hemicycle-mascarade",
+    "statut": "rejete_sensible",
+    "date": "2026-12-16T22:24:52",
+    "problemes_initiaux": 3,
+    "tentative": 3,
+    "bloc5": true,
+    "article_type": "breve",
+    "titre": "Budget 2027 : les sénateurs quittent l'hémicycle en dénonçant une mascarade",
+    "n_sources": 4,
+    "n_mots": 271,
+    "titre_rss": "Budget 2027 : Dénonçant une « mascarade » et furieux contre Sébastien Lecornu, les sénateurs quittent l’hémicycle",
+    "matiere_faits_distincts": 2637,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 3,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "budget-2027-amendement-udr-exoneration-indemnites-rupture",
+    "statut": "conforme_du_premier_coup",
+    "date": "2026-12-16T22:31:49",
+    "article_type": "breve",
+    "titre": "Budget 2027 : amendement UDR pour maintenir l'exonération des indemnités de rupture",
+    "n_sources": 2,
+    "n_mots": 148,
+    "titre_rss": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
+    "matiere_faits_distincts": 2785,
+    "matiere_redondance": 0.0,
+    "matiere_donnees_chiffrees": 2,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "actualite_factuelle"
+  },
+  {
+    "slug": "vigilant-solution-retenue-unite-robotique-combat-armee-terre",
+    "statut": "rejete_qualite",
+    "date": "2026-12-16T22:54:07",
+    "angle_insuffisant": true,
+    "raison": "Aucune phrase des faits ne lie un événement récent daté à une donnée chiffrée ou nommée propre à cet événement : le texte rapporte des recommandations sénatoriales et une annonce de Zelensky d'avril 2026, mais ne mentionne aucune décision officielle, contrat signé ou acte daté confirmant que Vigilant Solution a été « retenue » pour l'unité robotique de combat.",
+    "article_type": "breve",
+    "titre": "Vigilant Solution retenue pour l'unité robotique de combat de l'armée de terre",
+    "n_sources": 2,
+    "n_mots": 202,
+    "titre_rss": "L'armée fait des robots et de l'IA une priorité",
+    "matiere_faits_distincts": 3872,
+    "matiere_redondance": 0.01,
+    "matiere_donnees_chiffrees": 1,
+    "n_sources_injectees": 8,
+    "n_sources_trouvees": 8,
+    "n_sources_pertinentes": 2,
+    "nature_contenu": "rapport"
   }
 ]
