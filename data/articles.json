@@ -1,48 +1,17 @@
 [
   {
-    "slug": "budget-2027-amendement-udr-exoneration-indemnites-rupture",
-    "titre": "Budget 2027 : amendement UDR pour maintenir l’exonération des indemnités de rupture",
-    "categorie": "economie",
-    "nb_sources": 2,
-    "nb_mots": 147,
-    "format": "breve",
-    "date": "17 décembre 2026, 00h16",
-    "resume": [
-      "Le groupe UDR a déposé un amendement au projet de loi de finances 2027 pour préserver l'exonération fiscale des indemnités de rupture notifiées avant 2027."
-    ],
-    "image_keyword": "budget document france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-17T00:16:11+01:00"
-  },
-  {
     "slug": "epidemie-grippe-france-metropolitaine-corse-pre-epidemie",
     "titre": "L’épidémie de grippe touche toute la France métropolitaine sauf la Corse",
     "categorie": "sante",
     "nb_sources": 5,
     "nb_mots": 258,
     "format": "breve",
-    "date": "17 décembre 2026, 00h16",
+    "date": "16 décembre 2026, 22h12",
     "resume": [
       "L'épidémie de grippe sévit désormais dans toutes les régions de l'Hexagone hors Corse, qui reste en pré-épidémie, selon le bulletin du 16 décembre de Santé publique France."
     ],
     "image_keyword": "hospital emergency department france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-17T00:16:11+01:00"
-  },
-  {
-    "slug": "nvidia-perd-2900-milliards-capitalisation-boursiere-depuis-octobre",
-    "titre": "Nvidia perd 2 900 milliards de dollars en capitalisation boursière depuis octobre",
-    "categorie": "economie",
-    "nb_sources": 3,
-    "nb_mots": 92,
-    "format": "breve",
-    "date": "17 décembre 2026, 00h16",
-    "resume": [
-      "Depuis octobre, Nvidia a perdu 2 900 milliards de dollars de capitalisation boursière."
-    ],
-    "image_keyword": "stock market chart",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-17T00:16:11+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "cerballiance-fuite-donnees-700-laboratoires-14-decembre",
@@ -51,13 +20,12 @@
     "nb_sources": 6,
     "nb_mots": 159,
     "format": "breve",
-    "date": "16 décembre 2026, 14h50",
+    "date": "16 décembre 2026, 14h00",
     "resume": [
       "Le réseau Cerballiance a signalé lundi 14 décembre un accès non autorisé à des données personnelles de patients, dont les numéros de Sécurité sociale, suite à une faille sur un serveur d'un prestataire informatique."
     ],
     "image_keyword": "medical laboratory data breach",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-16T14:50:11+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "emissions-carbone-incendies-plus-bas-2003-copernicus",
@@ -66,13 +34,12 @@
     "nb_sources": 5,
     "nb_mots": 170,
     "format": "breve",
-    "date": "16 décembre 2026, 12h41",
+    "date": "16 décembre 2026, 11h55",
     "resume": [
       "Copernicus annonce un record bas historique des émissions mondiales de carbone liées aux incendies pour l'année 2026."
     ],
     "image_keyword": "wildfire smoke satellite",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-16T12:41:00+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "sante-publique-france-lance-reseau-urbacs-villes-resilientes-canicules",
@@ -81,13 +48,12 @@
     "nb_sources": 2,
     "nb_mots": 179,
     "format": "breve",
-    "date": "16 décembre 2026, 12h41",
+    "date": "16 décembre 2026, 11h36",
     "resume": [
       "Santé publique France a lancé le 28 avril 2026 le réseau Chaleur-Santé-Bâti-Urbanisme (UrBaCS) pour intégrer la dimension santé dans les projets urbains face aux canicules."
     ],
     "image_keyword": "urban heat island france",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-16T12:41:00+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "cour-comptes-europeenne-controles-obligations-vertes-nextgenerationeu",
@@ -96,13 +62,12 @@
     "nb_sources": 3,
     "nb_mots": 189,
     "format": "breve",
-    "date": "16 décembre 2026, 11h01",
+    "date": "16 décembre 2026, 09h10",
     "resume": [
       "Le rapport spécial 28/2026 de la Cour des comptes européenne juge le cadre des obligations vertes NextGenerationEU conforme aux standards de marché mais signale des vérifications de dépenses vertes parfois insuffisantes."
     ],
     "image_keyword": "european commission building",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-16T11:01:48+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "direction-generale-tresor-piratee-faille-microsoft-decembre-2026",
@@ -111,13 +76,12 @@
     "nb_sources": 3,
     "nb_mots": 158,
     "format": "breve",
-    "date": "16 décembre 2026, 08h48",
+    "date": "16 décembre 2026, 07h18",
     "resume": [
       "La direction générale du Trésor a été victime d’une intrusion informatique dans la nuit du 9 au 10 décembre 2026, exploitée via une faille critique d’un logiciel Microsoft."
     ],
     "image_keyword": "government building france",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-16T08:48:38+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "sante-publique-france-evaluation-good-behavior-game-ecole",
@@ -126,13 +90,12 @@
     "nb_sources": 3,
     "nb_mots": 254,
     "format": "breve",
-    "date": "16 décembre 2026, 00h46",
+    "date": "15 décembre 2026, 23h46",
     "resume": [
       "Santé publique France publie le 26 novembre 2026 l'évaluation du programme Good Behavior Game, testé dans 453 classes françaises entre 2015 et 2023, qui réduit les comportements perturbateurs et améliore les compétences des élèves en difficulté."
     ],
     "image_keyword": "elementary school classroom",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-16T00:46:23+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "openai-publie-etude-empreinte-chatgpt-eau-electricite",
@@ -141,13 +104,12 @@
     "nb_sources": 6,
     "nb_mots": 134,
     "format": "breve",
-    "date": "15 décembre 2026, 21h30",
+    "date": "15 décembre 2026, 21h07",
     "resume": [
       "OpenAI a publié le 9 décembre une étude inédite chiffrant la consommation moyenne d'une requête ChatGPT à 2,9 watt-heures d'électricité et près d'un millilitre d'eau pour refroidir les serveurs, sans couvrir l'entraînement des modèles ni la fabrication des infrastructures."
     ],
     "image_keyword": "data center servers",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-15T21:30:38+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "cnrs-ifremer-expertise-eolien-mer-biodiversite-juin-2026",
@@ -156,13 +118,12 @@
     "nb_sources": 5,
     "nb_mots": 257,
     "format": "breve",
-    "date": "15 décembre 2026, 14h04",
+    "date": "15 décembre 2026, 11h27",
     "resume": [
       "Le CNRS et l'Ifremer ont publié le 29 juin 2026 la synthèse d'une expertise scientifique collective sur les effets des parcs éoliens en mer sur la biodiversité marine et les socio-écosystèmes côtiers."
     ],
     "image_keyword": "offshore wind farm france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-15T14:04:33+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "alcoometre-2-3-millions-questionnaires-six-ans",
@@ -171,13 +132,12 @@
     "nb_sources": 4,
     "nb_mots": 221,
     "format": "breve",
-    "date": "15 décembre 2026, 06h01",
+    "date": "15 décembre 2026, 04h02",
     "resume": [
       "Santé publique France publie le bilan de six années d'utilisation de l'Alcoomètre, outil d'autoévaluation en ligne ayant enregistré 2,3 millions de questionnaires complets entre 2019 et 2024."
     ],
     "image_keyword": "alcohol assessment tool",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-15T06:01:20+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "france-vaccins-deploiement-100-millions-euros-recherche-vaccinale",
@@ -186,13 +146,12 @@
     "nb_sources": 5,
     "nb_mots": 190,
     "format": "breve",
-    "date": "15 décembre 2026, 00h34",
+    "date": "14 décembre 2026, 21h12",
     "resume": [
       "Le programme France Vaccins, doté de 100 millions d'euros sur quatre ans, a été officiellement déployé le 10 novembre 2026 pour accélérer le développement de vaccins contre les maladies infectieuses émergentes."
     ],
     "image_keyword": "vaccine research laboratory france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-15T00:34:20+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "ue-nouvelles-taxes-tabac-vapotage-juillet-2028",
@@ -201,13 +160,12 @@
     "nb_sources": 3,
     "nb_mots": 187,
     "format": "breve",
-    "date": "14 décembre 2026, 06h01",
+    "date": "14 décembre 2026, 05h21",
     "resume": [
       "Les ministres des finances de l'UE ont approuvé vendredi la modernisation de la fiscalité du tabac incluant vapotage et sachets de nicotine, applicable à partir de juillet 2028."
     ],
     "image_keyword": "european parliament building",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-14T06:01:21+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "lipoedeme-inserm-analyse-neuf-idees-recues-3-decembre-2026",
@@ -216,13 +174,12 @@
     "nb_sources": 6,
     "nb_mots": 289,
     "format": "breve",
-    "date": "13 décembre 2026, 06h01",
+    "date": "13 décembre 2026, 05h53",
     "resume": [
       "L'Inserm publie le 3 décembre 2026 une analyse déconstruisant neuf idées reçues sur le lipœdème, maladie chronique touchant les femmes et reconnue par l'OMS depuis 2022."
     ],
     "image_keyword": "medical research laboratory",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-13T06:01:30+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "satellite-gaia-catalogue-2-8-milliards-objets-celestes",
@@ -231,13 +188,12 @@
     "nb_sources": 4,
     "nb_mots": 201,
     "format": "breve",
-    "date": "11 décembre 2026, 23h28",
+    "date": "11 décembre 2026, 17h22",
     "resume": [
       "L'Agence spatiale européenne a rendu public le 2 décembre 2026 le quatrième catalogue de données du satellite Gaia, recensant 2,8 milliards d'objets célestes observés sur 66 mois."
     ],
     "image_keyword": "gaia satellite space",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-11T23:28:33+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "mortalite-hausse-29-pourcent-canicule-juin-2026",
@@ -246,13 +202,12 @@
     "nb_sources": 3,
     "nb_mots": 212,
     "format": "breve",
-    "date": "11 décembre 2026, 09h15",
+    "date": "11 décembre 2026, 07h04",
     "resume": [
       "Santé publique France signale 2 025 décès supplémentaires la semaine du 22 au 28 juin 2026, portant le total à 8 973, une hausse de 29,1% en une semaine, pendant la canicule."
     ],
     "image_keyword": "heat wave france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-11T09:15:22+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "cnil-mise-demeure-fisc-piratage-ete-2026",
@@ -261,13 +216,12 @@
     "nb_sources": 4,
     "nb_mots": 145,
     "format": "breve",
-    "date": "10 décembre 2026, 22h26",
+    "date": "10 décembre 2026, 15h53",
     "resume": [
       "La CNIL a mis en demeure la Direction générale des finances publiques de corriger ses manquements de sécurité dans les six mois, après le vol de données fiscales et cadastrales de plus d'un million de Français cet été."
     ],
     "image_keyword": "government building france",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-10T22:26:58+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "cyberattaque-chu-bordeaux-quatre-millions-patients-donnees-fuite",
