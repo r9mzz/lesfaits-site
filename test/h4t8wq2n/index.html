@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
+@font-face{font-family:"Schibsted";src:url(/src/fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{--fond:#fbfbfa;--ink:#111214;--mute:#6e7076;--ligne:#0000000f;--carte:#fff;--blue-ink:#4A66A0;--rayon:28px;--doux:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--fond);color:var(--ink);font:400 16px/1.55 ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:0;-webkit-font-smoothing:antialiased}
@@ -13,14 +14,14 @@ a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;ob
 .petit{font-size:12.5px;color:var(--mute)}.bleu{color:var(--blue-ink)}
 .page{max-width:1680px;margin:0 auto;padding:0 clamp(24px,4vw,64px)}
 header{position:sticky;top:0;z-index:5;background:#fbfbfacc;backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px)}
-.barre{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
-.marque{justify-self:center;font-weight:600;font-size:17px;letter-spacing:-.02em}.marque i{font-style:normal;color:var(--blue-ink)}
+.barre{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}
+.marque{justify-self:center;display:inline-flex;align-items:baseline;font-family:"Schibsted",ui-sans-serif,"Segoe UI",sans-serif;font-weight:500;font-size:clamp(28px,2.6vw,36px);letter-spacing:-.05em;color:var(--ink)}.marque b{font-weight:800}.marque::after{content:"";width:.3em;height:.3em;border-radius:50%;background:#2F54FF;margin-left:.06em}
 .barre .date{font-size:13px;color:var(--mute)}.barre .droite{justify-self:end;display:flex;gap:8px}
 .pilule{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 15px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--ligne),0 1px 2px #0000000a;font-size:13.5px;font-weight:500;transition:transform .4s var(--doux)}.pilule:hover{transform:translateY(-1px)}
 .pilule.noire{background:var(--ink);color:#fff;box-shadow:none}
 nav.rubriques{display:flex;justify-content:center;gap:4px;padding:0 0 14px;overflow-x:auto;scrollbar-width:none}
 nav.rubriques a{padding:7px 13px;border-radius:99px;font-size:13.5px;color:var(--mute);white-space:nowrap;transition:background .25s,color .25s}nav.rubriques a:hover,nav.rubriques a[aria-current]{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--ligne)}
-.ouverture{display:grid;justify-items:center;text-align:center;padding:110px 0 84px}.kicker{flex-wrap:wrap;justify-content:center;display:flex;align-items:center;gap:14px;margin-bottom:28px;font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-ink);font-variant-numeric:tabular-nums}.kicker .sep{width:28px;height:1px;background:currentColor;opacity:.5}
+.ouverture{display:grid;justify-items:center;text-align:center;padding:44px 0 52px}.kicker{flex-wrap:wrap;justify-content:center;display:flex;align-items:center;gap:14px;margin-bottom:28px;font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-ink);font-variant-numeric:tabular-nums}.kicker .sep{width:28px;height:1px;background:currentColor;opacity:.5}
 .ouverture h1{font-size:clamp(34px,5.2vw,64px);line-height:1.1;max-width:14em}
 .ouverture p{margin-top:16px;color:var(--mute);font-size:17px;max-width:34em}
 .ouverture .actions{display:flex;gap:8px;margin-top:26px;flex-wrap:wrap;justify-content:center}
@@ -37,32 +38,29 @@ nav.rubriques a{padding:7px 13px;border-radius:99px;font-size:13.5px;color:var(-
 .fil a{display:grid;grid-template-columns:62px 110px 1fr auto;gap:20px;align-items:center;padding:21px 0;border-bottom:1px solid var(--ligne);transition:padding .35s var(--doux)}.fil a:last-child{border:0}.fil a:hover{padding-inline-start:6px}
 .fil time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--mute)}.fil .rub{font-size:12.5px;font-weight:600;color:var(--blue-ink)}.fil .t{font-weight:500}.fil .fl{color:#b5b6ba}
 .trois{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.trois .img{aspect-ratio:4/3;overflow:hidden}.trois .txt{padding:24px 26px 28px}.trois h3{font-size:20px;line-height:1.28;margin-top:8px}
-.pourquoi{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;border-radius:36px;background:linear-gradient(160deg,#fff,#f3f5fb);box-shadow:0 0 0 1px var(--ligne);padding:48px}
+.pourquoi{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;border-radius:36px;background:linear-gradient(160deg,#fff,#f3f5fb);box-shadow:0 0 0 1px var(--ligne);padding:48px}
 .pourquoi h2{font-size:clamp(26px,3vw,40px);line-height:1.12}.pourquoi .intro p{margin-top:14px;color:var(--mute)}.pourquoi .intro a{color:var(--blue-ink)}
-.encadre{background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--ligne),0 20px 40px -30px #4a66a055;padding:22px 24px}
-.encadre h3{font-size:15px;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
-.encadre dl{display:grid;gap:14px}.encadre dt{font-size:12.5px;font-weight:600;color:var(--blue-ink);margin-bottom:3px}.encadre dd{font-size:14.5px;color:#34363b}
-.sources{display:grid;gap:6px;margin-top:6px}.src{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;padding:9px 12px;border-radius:12px;background:#f6f7f9}
-.niv{display:inline-flex;gap:3px}.niv i{width:7px;height:7px;border-radius:2px;background:#d7dbe6}.niv i.on{background:var(--blue-ink)}
+.regles{display:grid;gap:14px}.regle{display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:start;background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--ligne);padding:22px 26px}
+.regle .num{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--blue-ink);font-variant-numeric:tabular-nums}.regle h3{font-size:17px;font-weight:600;margin:4px 0 6px}.regle p{color:#34363b;font-size:15px}
+.liste{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.liste li{font-size:13.5px;padding:5px 11px;border-radius:99px;background:#f2f3f6}
+.barres{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}.barres del{font-size:15px;color:#8a1f1f;text-decoration-thickness:2px;text-decoration-color:#c0392b}
 .lettre{display:grid;justify-items:center;text-align:center;padding:90px 0 70px}.lettre h2{font-size:clamp(28px,3.6vw,46px);max-width:14em;line-height:1.12}.lettre p{color:var(--mute);margin-top:12px}.lettre .pilule{margin-top:26px}
 footer{border-top:1px solid var(--ligne);padding:28px 0 40px}footer .page{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mute)}footer nav{display:flex;gap:18px;flex-wrap:wrap}
 @media(max-width:860px){.une,.pourquoi,.une .grande{grid-template-columns:1fr}.moy{grid-template-columns:1fr}.moy>div:last-child{padding:20px 22px 24px}.pourquoi{padding:28px;gap:24px}.trois{grid-template-columns:1fr}.fil a{grid-template-columns:52px 1fr;gap:4px 12px}.fil .t{grid-column:1/-1}.fil .fl{display:none}.barre .date,.barre .droite .pilule:not(.noire){display:none}.barre{grid-template-columns:auto 1fr}.marque{justify-self:start}nav.rubriques{justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
-  <script src="/src/newsletter.js?v=6" defer></script>
-</head>
+</style></head>
 <body>
 <header><div class="page">
- <div class="barre"><span class="date">Dimanche 20 décembre 2026</span><a class="marque" href="/">les faits<i>.</i></a><div class="droite"><a class="pilule" href="/recherche.html">Rechercher</a><a class="pilule noire" href="#lettre">La lettre</a></div></div>
+ <div class="barre"><span class="date">Lundi 21 décembre 2026</span><a class="marque" href="/" aria-label="Les Faits, accueil"><b>les</b>faits</a><div class="droite"><a class="pilule" href="/recherche.html">Rechercher</a><a class="pilule noire" href="#lettre">La lettre</a></div></div>
  <nav class="rubriques" aria-label="Rubriques"><a href="/" aria-current="page">À la une</a><a href="/categories/societe.html">Société</a><a href="/categories/science.html">Science</a><a href="/categories/economie.html">Économie</a><a href="/categories/tech.html">Tech</a><a href="/categories/sante.html">Santé</a><a href="/categories/environnement.html">Environnement</a><a href="/breves.html">Brèves</a></nav>
 </div></header>
 
 <main class="page">
  <section class="ouverture">
-  <div class="kicker"><span>Édition du dimanche 20 décembre</span><span class="sep"></span><span>167 articles vérifiés</span></div>
-  <h1 class="titre">L’actualité vérifiée, expliquée simplement.</h1>
-  <p>Chaque article dit d’où il vient : ses sources, la règle qui a permis de le publier et le résultat de sa vérification.</p>
-  <div class="actions"><a class="pilule noire" href="#une">Lire la une</a><a class="pilule" href="#pourquoi">Comment on vérifie</a></div>
+  <div class="kicker"><span>Édition du lundi 21 décembre</span><span class="sep"></span><span>167 articles vérifiés</span></div>
+  <h1 class="titre">Les faits, sans notre avis.</h1>
+  <p>On enlève les mots qui orientent. Chaque article donne ses sources, que vous pouvez ouvrir. Vous vous faites votre opinion.</p>
+  <div class="actions"><a class="pilule noire" href="#une">Lire la une</a><a class="pilule" href="#pourquoi">Ce qu’on enlève</a></div>
  </section>
 
  <section class="une" id="une" aria-label="À la une">
@@ -78,19 +76,16 @@ footer{border-top:1px solid var(--ligne);padding:28px 0 40px}footer .page{displa
  </section>
 
  <section class="bloc" aria-labelledby="rub-t">
-  <div class="bloc-tete"><h2 class="titre" id="rub-t">Santé</h2><a class="petit bleu" href="/categories/sante.html">Voir la rubrique →</a></div>
-  <div class="trois"><a class="carte" href="/articles/alcoometre-2-3-millions-questionnaires-six-ans.html"><div class="img"><img src="/assets/images/alcoometre-2-3-millions-questionnaires-six-ans.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Santé</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">Alcoomètre : 2,3 millions de questionnaires en six ans</h3></div></a><a class="carte" href="/articles/france-vaccins-deploiement-100-millions-euros-recherche-vaccinale.html"><div class="img"><img src="/assets/images/france-vaccins-deploiement-100-millions-euros-recherche-vaccinale.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Santé</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">France Vaccins déploie 100 millions d’euros pour accélérer la recherche vaccinale</h3></div></a><a class="carte" href="/articles/lipoedeme-inserm-analyse-neuf-idees-recues-3-decembre-2026.html"><div class="img"><img src="/assets/images/lipoedeme-inserm-analyse-neuf-idees-recues-3-decembre-2026.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Santé</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">L’Inserm publie le 3 décembre 2026 une analyse sur neuf idées reçues du lipœdème</h3></div></a></div>
+  <div class="bloc-tete"><h2 class="titre" id="rub-t">Dans chaque rubrique</h2></div>
+  <div class="trois"><a class="carte" href="/articles/lula-candidat-quatrieme-mandat-bresil.html"><div class="img"><img src="/assets/images/lula-candidat-quatrieme-mandat-bresil.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Société</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">Lula se porte candidat pour un quatrième mandat au Brésil</h3></div></a><a class="carte" href="/articles/satellite-gaia-catalogue-2-8-milliards-objets-celestes.html"><div class="img"><img src="/assets/images/satellite-gaia-catalogue-2-8-milliards-objets-celestes.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Science</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">Le satellite Gaia publie son catalogue de 2,8 milliards d’objets célestes</h3></div></a><a class="carte" href="/articles/ue-nouvelles-taxes-tabac-vapotage-juillet-2028.html"><div class="img"><img src="/assets/images/ue-nouvelles-taxes-tabac-vapotage-juillet-2028.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Économie</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">L’UE adopte de nouvelles taxes sur le tabac et le vapotage pour 2028</h3></div></a><a class="carte" href="/articles/cnil-mise-demeure-fisc-piratage-ete-2026.html"><div class="img"><img src="/assets/images/cnil-mise-demeure-fisc-piratage-ete-2026.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Tech</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">La CNIL met en demeure le fisc après le piratage de l’été</h3></div></a><a class="carte" href="/articles/alcoometre-2-3-millions-questionnaires-six-ans.html"><div class="img"><img src="/assets/images/alcoometre-2-3-millions-questionnaires-six-ans.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Santé</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">Alcoomètre : 2,3 millions de questionnaires en six ans</h3></div></a><a class="carte" href="/articles/cnrs-ifremer-expertise-eolien-mer-biodiversite-juin-2026.html"><div class="img"><img src="/assets/images/cnrs-ifremer-expertise-eolien-mer-biodiversite-juin-2026.webp" alt="" loading="lazy"></div><div class="txt"><div class="meta"><b>Environnement</b><span class="pt"></span><span>Brève</span></div><h3 class="titre">Le CNRS et l’Ifremer publient une expertise sur l’éolien en mer et la biodiversité</h3></div></a></div>
  </section>
 
  <section class="bloc pourquoi" id="pourquoi" aria-labelledby="pq-t">
-  <div class="intro"><p class="petit bleu">En bas de chaque article</p><h2 class="titre" id="pq-t">Pourquoi cet article a été publié.</h2><p>Pas un badge : une explication en clair, que chacun peut contrôler. Exemple réel, l’article de une : <a href="/articles/epidemie-grippe-france-metropolitaine-corse-pre-epidemie.html">L’épidémie de grippe touche toute la France métropolitaine sauf la Corse</a>.</p></div>
-  <div class="encadre">
-   <h3>Pourquoi cet article a été publié</h3>
-   <dl>
-    <div><dt>Sources, de la plus fiable à la moins fiable</dt><dd><div class="sources"><div class="src">Santé publique France <span class="niv" role="img" aria-label="source primaire"><i class="on"></i><i class="on"></i><i class="on"></i></span></div><div class="src">France Info <span class="niv" role="img" aria-label="média de référence"><i class="on"></i><i class="on"></i><i></i></span></div><div class="src">Sud Ouest <span class="niv" role="img" aria-label="média de référence"><i class="on"></i><i class="on"></i><i></i></span></div><div class="src">Notretemps <span class="niv" role="img" aria-label="source de contexte"><i class="on"></i><i></i><i></i></span></div></div></dd></div>
-    <div><dt>Règle de publication</dt><dd>5 sources distinctes — 1 source primaire (institution, gouvernement, revue scientifique), 2 médias de référence, 2 sources de contexte. Notre règle : au moins une source primaire ou deux sources secondaires indépendantes, sinon l&#x27;article n&#x27;est pas publié.</dd></div>
-    <div><dt>Résultat de la vérification</dt><dd>Le contrôle automatisé n&#x27;a détecté aucun défaut bloquant : article publié tel que généré.</dd></div>
-   </dl>
+  <div class="intro"><p class="petit bleu">En bas de chaque article</p><h2 class="titre" id="pq-t">Pourquoi cet article a été publié.</h2><p>Avant d’être publié, chaque texte passe les mêmes contrôles. Exemple réel, l’article de une : <a href="/articles/epidemie-grippe-france-metropolitaine-corse-pre-epidemie.html">L’épidémie de grippe touche toute la France métropolitaine sauf la Corse</a>.</p></div>
+  <div class="regles">
+   <div class="regle"><span class="num">5</span><div><h3>sources distinctes</h3><p>Toutes citées et ouvrables en bas de l’article :</p><ul class="liste"><li>Santé publique France</li><li>France Info</li><li>Sud Ouest</li><li>Notretemps</li><li>ICI</li></ul></div></div>
+   <div class="regle"><span class="num">0</span><div><h3>mot qui oriente</h3><p>Ces mots et tournures sont retirés de chaque texte :</p><ul class="barres"><li><del>incroyable</del></li><li><del>choc</del></li><li><del>insolite</del></li><li><del>stupéfiant</del></li><li><del>constitue un enjeu majeur</del></li><li><del>s’inscrit dans une dynamique</del></li><li><del>pourrait transformer</del></li><li><del>il est essentiel de</del></li></ul></div></div>
+   <div class="regle"><span class="num">✓</span><div><h3>Vérifié contre les sources</h3><p>Le contrôle automatisé n&#x27;a détecté aucun défaut bloquant : article publié tel que généré. Chaque chiffre et chaque date doivent figurer dans une source.</p></div></div>
   </div>
  </section>
 
