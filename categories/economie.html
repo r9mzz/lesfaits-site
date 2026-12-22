@@ -24,7 +24,7 @@
   <meta name="twitter:description" content="Toute l'actualité Économie de Les Faits."/>
   <meta name="twitter:image" content="https://lesfaits.info/assets/images/og-home.jpg"/>
   <base href="/"/>
-  <link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=6"/>
+  <link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=7"/>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
@@ -40,12 +40,16 @@
 function ouvre(o){o.classList.add("o");o.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden"}
 function ferme(){document.querySelectorAll(".pg3-ov.o").forEach(function(o){o.classList.remove("o");o.setAttribute("aria-hidden","true")});document.documentElement.style.overflow=""}
 function data(cb){if(D)return cb(D);fetch("/data/articles.json").then(function(r){return r.json()}).then(function(d){D=(Array.isArray(d)?d:d.articles||[]);cb(D)})}
-window.pg3Carte=function(a,grand){var c=C[a.categorie]||"";return '<a class="k-c'+(grand?' k-g':'')+'" href="/articles/'+a.slug+'.html"><div class="k-im k-'+a.categorie+'"><img loading="lazy" src="/assets/images/'+a.slug+(grand?'':'-480')+'.webp" alt="" onerror="this.remove()"><span>'+c+'</span></div><div class="k-tx"><span class="k-m">'+c+' · '+(a.date||"").split(",")[0]+(a.format==="breve"?' · Brève':'')+'</span><h3>'+a.titre+'</h3></div></a>'};
+window.pg3Carte=function(a,grand){var c=C[a.categorie]||"";return '<a class="k-c'+(grand?' k-g':'')+'" href="/articles/'+a.slug+'.html"><div class="k-im k-'+a.categorie+'"><img loading="lazy" src="/assets/images/'+a.slug+(grand?'':'-480')+'.webp" alt="" onerror="this.remove()"><span>'+c+'</span></div><div class="k-tx"><span class="k-m">'+c+' · '+(a.date||"").split(",")[0]+(a.format==="breve"?'<span class="k-fmt"> · Brève</span>':'')+'</span><h3>'+a.titre+'</h3></div></a>'};
 window.pg3Data=data;
 $("pg3b").onclick=function(){ouvre($("pg3m"))};$("pg3s").onclick=function(){ouvre($("pg3r"));setTimeout(function(){$("pg3q").focus()},60);data(function(){})};
 document.querySelectorAll(".pg3-x").forEach(function(b){b.onclick=ferme});document.addEventListener("keydown",function(e){if(e.key==="Escape")ferme()});
 var n=function(t){return (t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")};
 $("pg3q").oninput=function(){var q=n(this.value.trim());data(function(d){if(q.length<2){$("pg3qr").innerHTML="";$("pg3qn").textContent="";return}var r=d.filter(function(a){return n(a.titre+" "+[].concat(a.resume||[]).join(" ")+" "+(C[a.categorie]||"")).indexOf(q)>=0});$("pg3qn").textContent=r.length+" résultat"+(r.length>1?"s":"");$("pg3qr").innerHTML=r.slice(0,24).map(function(a){return pg3Carte(a)}).join("")})};
+/* Téléphone (22/12) : la rubrique ouverte est marquée et visible, et la ligne des rubriques se replie quand on descend. */
+var B=document.querySelector(".pg3-bar"),N=B.querySelector(".pg3-nav"),y0=scrollY;
+N.querySelectorAll("a").forEach(function(a){if(a.pathname===location.pathname){a.setAttribute("aria-current","page");var x=a.offsetLeft-N.offsetLeft;if(x+a.offsetWidth>N.clientWidth-40)N.scrollLeft=x-24}});
+addEventListener("scroll",function(){var y=scrollY;if(Math.abs(y-y0)<8)return;B.classList.toggle("replie",y>y0&&y>160);y0=y},{passive:true});
 })();</script><!--/pg3-barre-->
 
 
@@ -81,7 +85,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">Canal+ ouvre la voie à la résiliation de ses accords cinéma après la hausse de TVA</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">5 sources</span>
-              <span class="meta__sep">·</span><span>22 décembre 2026, 12h32</span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
+              <span class="meta__sep">·</span><span>22 décembre 2026<span class="meta__h">, 11h17</span></span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
             </div>
           </div>
         </a>
@@ -93,7 +97,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">L’UE adopte de nouvelles taxes sur le tabac et le vapotage pour 2028</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">3 sources</span>
-              <span class="meta__sep">·</span><span>14 décembre 2026, 05h21</span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
+              <span class="meta__sep">·</span><span>14 décembre 2026<span class="meta__h">, 05h21</span></span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
             </div>
           </div>
         </a>
@@ -105,7 +109,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">Inflation à 2,1% en France sur un an en juillet</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">4 sources</span>
-              <span class="meta__sep">·</span><span>14 août 2026, 15h40</span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
+              <span class="meta__sep">·</span><span>14 août 2026<span class="meta__h">, 15h40</span></span><span class="meta__sep">·</span><span class="meta__format">Brève</span>
             </div>
           </div>
         </a>
@@ -117,7 +121,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">Changements au 1er août pour votre budget</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">5 sources</span>
-              <span class="meta__sep">·</span><span>2 août 2026, 06h01</span>
+              <span class="meta__sep">·</span><span>2 août 2026<span class="meta__h">, 06h01</span></span>
             </div>
           </div>
         </a>
@@ -129,7 +133,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">Allemagne : le chancelier Friedrich Merz annonce des réformes économiques</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">4 sources</span>
-              <span class="meta__sep">·</span><span>2 juillet 2026, 18h00</span>
+              <span class="meta__sep">·</span><span>2 juillet 2026<span class="meta__h">, 18h00</span></span>
             </div>
           </div>
         </a>
@@ -141,7 +145,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">La France face à une dette publique non soutenable selon Jean Peyrelevade</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">4 sources</span>
-              <span class="meta__sep">·</span><span>1 juillet 2026, 18h00</span>
+              <span class="meta__sep">·</span><span>1 juillet 2026<span class="meta__h">, 18h00</span></span>
             </div>
           </div>
         </a>
@@ -153,7 +157,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">Régularisation de sans-papiers en Espagne</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">4 sources</span>
-              <span class="meta__sep">·</span><span>1 juillet 2026, 07h00</span>
+              <span class="meta__sep">·</span><span>1 juillet 2026<span class="meta__h">, 07h00</span></span>
             </div>
           </div>
         </a>
@@ -165,7 +169,7 @@ document.addEventListener('DOMContentLoaded',function(){var btn=document.getElem
             <h3 class="title-sm">CMA CGM investit 700 millions de dollars à Mombasa</h3>
             <div class="meta" style="margin-top:10px">
               <span class="meta__src">4 sources</span>
-              <span class="meta__sep">·</span><span>27 juin 2026, 09h36</span>
+              <span class="meta__sep">·</span><span>27 juin 2026<span class="meta__h">, 09h36</span></span>
             </div>
           </div>
         </a>
