@@ -5,7 +5,7 @@
     <link>https://lesfaits.info/</link>
     <description>Journal numérique français rédigé par IA. Juste les faits. Aucun parti pris.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:36:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:40:02 GMT</lastBuildDate>
     <ns0:link href="https://lesfaits.info/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://lesfaits.info/assets/images/og-default.jpg</url>
@@ -13,10 +13,19 @@
       <link>https://lesfaits.info/</link>
     </image>
     <item>
-      <title>La garantie emeutes entrera en vigueur le 1er janvier 2027</title>
+      <title>Livret A : les retraits dépassent les dépôts de 590 millions d’euros en novembre</title>
+      <link>https://lesfaits.info/articles/decollecte-livret-a-590-millions-euros-novembre-2026.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/decollecte-livret-a-590-millions-euros-novembre-2026.html</guid>
+      <description>En novembre 2026, les Français ont retiré de leurs Livrets A 590 millions d’euros de plus qu’ils n’y ont versé, selon les chiffres publiés le 23 décembre par la Caisse des dépôts.</description>
+      <category>societe</category>
+      <enclosure url="https://lesfaits.info/assets/images/decollecte-livret-a-590-millions-euros-novembre-2026.jpg" type="image/jpeg" length="0" />
+      <pubDate>Wed, 23 Dec 2026 21:40:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>La garantie émeutes entrera en vigueur le 1er janvier 2027</title>
       <link>https://lesfaits.info/articles/garantie-emeutes-entree-vigueur-1er-janvier-2027.html</link>
       <guid isPermaLink="true">https://lesfaits.info/articles/garantie-emeutes-entree-vigueur-1er-janvier-2027.html</guid>
-      <description>Un décret publié le 23 décembre 2026 au Journal officiel instaure une garantie emeutes effective au 1er janvier 2027, couvrant les dommages matériels directs dans les contrats d'assurance dommages.</description>
+      <description>La garantie émeutes, qui couvrira automatiquement les dégâts causés par des émeutes en France dans tous les contrats d’assurance dommages, entrera en vigueur le 1er janvier 2027, selon un décret publié le 23 décembre 2026 au Journal officiel.</description>
       <category>societe</category>
       <enclosure url="https://lesfaits.info/assets/images/garantie-emeutes-entree-vigueur-1er-janvier-2027.jpg" type="image/jpeg" length="0" />
       <pubDate>Wed, 23 Dec 2026 17:36:58 GMT</pubDate>
@@ -25,8 +34,8 @@
       <title>Deux morts dans l’incendie d’une chambre de bonne à Paris</title>
       <link>https://lesfaits.info/articles/deux-morts-incendie-chambre-bonne-paris-16e.html</link>
       <guid isPermaLink="true">https://lesfaits.info/articles/deux-morts-incendie-chambre-bonne-paris-16e.html</guid>
-      <description>Deux personnes ont péri dans l'incendie d'une chambre de bonne au dernier étage d'un immeuble du 16e arrondissement de Paris dans la nuit de lundi à mardi.</description>
-      <category>environnement</category>
+      <description>Deux personnes sont mortes dans l’incendie d’une chambre de bonne, au dernier étage d’un immeuble du 16e arrondissement de Paris, dans la nuit du lundi 21 au mardi 22 décembre 2026, selon le parquet et les pompiers.</description>
+      <category>societe</category>
       <enclosure url="https://lesfaits.info/assets/images/deux-morts-incendie-chambre-bonne-paris-16e.jpg" type="image/jpeg" length="0" />
       <pubDate>Wed, 23 Dec 2026 17:36:58 GMT</pubDate>
     </item>
@@ -151,7 +160,7 @@
       <title>Une coulée de boue fait 25 morts dans les Andes péruviennes</title>
       <link>https://lesfaits.info/articles/perou-coulee-boue-25-morts-huancavelica.html</link>
       <guid isPermaLink="true">https://lesfaits.info/articles/perou-coulee-boue-25-morts-huancavelica.html</guid>
-      <description>Une coulée de boue a fait 25 morts dans le district d’Ascension, dans la province de Huancavelica, au Pérou, après cinq jours de recherches.</description>
+      <description>Vingt-cinq personnes sont mortes dans la coulée de boue qui a frappé le 16 décembre 2026 le district d’Ascension, dans les Andes péruviennes, selon un bilan établi le 21 décembre, à la fin des recherches.</description>
       <category>environnement</category>
       <enclosure url="https://lesfaits.info/assets/images/perou-coulee-boue-25-morts-huancavelica.jpg" type="image/jpeg" length="0" />
       <pubDate>Tue, 22 Dec 2026 22:21:38 GMT</pubDate>
@@ -178,18 +187,9 @@
       <title>Le Parlement européen adopte de nouvelles règles sur les services de paiement</title>
       <link>https://lesfaits.info/articles/parlement-europeen-nouvelles-regles-services-paiement.html</link>
       <guid isPermaLink="true">https://lesfaits.info/articles/parlement-europeen-nouvelles-regles-services-paiement.html</guid>
-      <description>Le Parlement européen a approuvé le 15 décembre de nouvelles règles sur les services de paiement visant à renforcer la concurrence et à mieux protéger les consommateurs contre la fraude et les frais cachés.</description>
+      <description>Le Parlement européen a approuvé le 15 décembre 2026 de nouvelles règles sur les services de paiement, qui doivent renforcer la concurrence et mieux protéger les consommateurs contre la fraude et les frais cachés.</description>
       <category>societe</category>
       <enclosure url="https://lesfaits.info/assets/images/parlement-europeen-nouvelles-regles-services-paiement.jpg" type="image/jpeg" length="0" />
-      <pubDate>Tue, 22 Dec 2026 11:32:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>240 migrants découverts sur des îles de Krabi, enquête pour traite ouverte</title>
-      <link>https://lesfaits.info/articles/240-migrants-decouverts-iles-krabi-traite-etres-humains.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/240-migrants-decouverts-iles-krabi-traite-etres-humains.html</guid>
-      <description>Les autorités thaïlandaises ont découvert 240 migrants, pour la plupart des Bangladais, sur deux îles de la province de Krabi, dans le sud du pays, et ouvert une enquête pour traite d’êtres humains.</description>
-      <category>societe</category>
-      <enclosure url="https://lesfaits.info/assets/images/240-migrants-decouverts-iles-krabi-traite-etres-humains.jpg" type="image/jpeg" length="0" />
       <pubDate>Tue, 22 Dec 2026 11:32:09 GMT</pubDate>
     </item>
   </channel>
