@@ -20,7 +20,7 @@
   <link rel="alternate" type="application/rss+xml" title="Les Faits — RSS" href="/feed.xml"/>
   <title>Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh — Les Faits</title>
   <base href="/"/>
-  <link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=11"/>
+  <link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=12"/>
   <script>
 (function(){var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s==='dark'?'dark':'light');
   // Header scroll shadow
@@ -45,7 +45,7 @@
 function ouvre(o){o.classList.add("o");o.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden"}
 function ferme(){document.querySelectorAll(".pg3-ov.o").forEach(function(o){o.classList.remove("o");o.setAttribute("aria-hidden","true")});document.documentElement.style.overflow=""}
 function data(cb){if(D)return cb(D);fetch("/data/articles.json").then(function(r){return r.json()}).then(function(d){D=(Array.isArray(d)?d:d.articles||[]);cb(D)})}
-window.pg3Carte=function(a,grand){var c=C[a.categorie]||"";return '<a class="k-c'+(grand?' k-g':'')+'" href="/articles/'+a.slug+'.html"><div class="k-im k-'+a.categorie+'"><img loading="lazy" src="/assets/images/'+a.slug+(grand?'':'-480')+'.webp" alt="" onerror="this.remove()"><span>'+c+'</span></div><div class="k-tx"><span class="k-m"><b class="r--'+a.categorie+'">'+c+'</b> · '+(a.date||"").split(",")[0].replace(" "+new Date().getFullYear(),function(y){return '<span class="k-an">'+y+'</span>'})+(a.format==="breve"?'<span class="k-fmt"> · Brève</span>':'')+'</span><h3>'+a.titre+'</h3></div></a>'};
+window.pg3Carte=function(a,grand){var c=C[a.categorie]||"";return '<a class="k-c'+(grand?' k-g':'')+'" href="/articles/'+a.slug+'.html"><div class="k-im k-'+a.categorie+'"><img loading="lazy" src="/assets/images/'+a.slug+(grand?'':'-480')+'.webp" alt="" onerror="this.remove()"><span>'+c+'</span></div><div class="k-tx"><span class="k-m"><b class="r--'+a.categorie+'">'+c+'</b> · '+(a.date||"").split(",")[0].replace(" "+new Date().getFullYear(),function(y){return '<span class="k-an">'+y+'</span>'})+(a.format==="breve"?'<span class="k-fmt"> · Brève</span>':'')+(a.nb_sources?'<span class="k-src">'+a.nb_sources+' sources</span>':'')+'</span><h3>'+a.titre+'</h3></div></a>'};
 window.pg3Data=data;
 $("pg3b").onclick=function(){ouvre($("pg3m"))};$("pg3s").onclick=function(){ouvre($("pg3r"));setTimeout(function(){$("pg3q").focus()},60);if(n($("pg3q").value.trim()).length<2)recents()};
 /* Champ vide : les derniers titres, plutôt qu'un écran blanc (22/12). */
@@ -106,7 +106,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();
 </div>
   
   <div class="art__rule"></div>
-  <figure style="margin-bottom:28px"><img class="art__hero" src="assets/images/redmi-15-5g-smartphone-abordable.jpg" alt="Illustration : Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh" loading="eager" fetchpriority="high" style="aspect-ratio:16/9;object-fit:cover"/></figure>
+  <!-- Image source: Pexels / Alexas Fotos | Type: pexels -->
+<figure class="article__hero" data-img-source="pexels" data-img-credit="Pexels / Alexas Fotos" style="margin-bottom:28px"><img class="art__hero" src="assets/images/redmi-15-5g-smartphone-abordable.jpg" alt="Illustration : Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh" loading="eager" fetchpriority="high" style="aspect-ratio:16/9;object-fit:cover"/></figure>
   <p class="art__resume">Le Redmi 15 5G est un smartphone abordable proposé par Xiaomi, équipé d’un écran de 6,9 pouces avec un taux de rafraîchissement de 144 Hz et d’une batterie de 7000 mAh, selon les spécifications techniques fournies par Xiaomi France. Ce modèle est actuellement disponible à moins de 150 €, ce qui en fait une offre attractive pour les consommateurs à la recherche d’un smartphone performant sans dépasser les 150 €, comme indiqué sur le site de Futura Sciences. Le Redmi 15 5G est équipé d’un processeur Qualcomm Snapdragon 6s Gen 3, d’un capteur photo principal de 50 mégapixels assisté par l’IA et d’une connectivité 5G en version mondiale, selon les caractéristiques techniques fournies par Xiaomi France.</p>
   <h2 class="art__h2">Les faits</h2><p>Selon les spécifications techniques fournies par Xiaomi France, le Redmi 15 5G est équipé d’un écran de 6,9 pouces avec un taux de rafraîchissement de 144 Hz, ce qui en fait un choix attractif pour les utilisateurs qui recherchent une expérience visuelle fluide. D’après les tests réalisés par les sites spécialisés tels que Les Mobiles et Notebookcheck, le Redmi 15 5G offre une autonomie record grâce à sa batterie de 7000 mAh. Selon les tests de Frandroid, le Redmi 15 5G est capable de tenir plus de deux jours avec une utilisation intensive. Le processeur Qualcomm Snapdragon 6s Gen 3 équipant ce modèle est conçu pour offrir une réactivité convaincante pour les usages quotidiens, sans atteindre les sommets des processeurs haut de gamme, selon les informations fournies par Qualcomm.</p>
   <h2 class="art__h2">Contexte</h2><p>Le marché des smartphones abordables est en constante évolution, avec des marques telles que Xiaomi qui proposent des modèles de plus en plus performants à des prix de plus en plus compétitifs. Selon les données de marché fournies par les sites spécialisés, le Redmi 15 5G est l’un des meilleurs choix pour les consommateurs qui recherchent un smartphone abordable avec des caractéristiques techniques de haut niveau. D’après les comparatifs réalisés par les sites tels que Idealo, le Redmi 15 5G est actuellement l’un des meilleurs smartphones 5G disponibles à moins de 150 €. Les tests réalisés par les sites spécialisés tels que Unite4buy et Nomade Urbain ont également mis en évidence les qualités de ce modèle, notamment en termes d’autonomie et de performances.</p>
@@ -379,8 +380,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();
         var resumeEl=document.querySelector('.art__resume');
         if(resumeEl)nodes.push(resumeEl);
         document.querySelectorAll('.art__h2').forEach(function(h2){
-          var p=h2.nextElementSibling;
-          if(p&&p.tagName==='P')nodes.push(p);
+          for(var p=h2.nextElementSibling;p&&p.tagName==='P';p=p.nextElementSibling)nodes.push(p);
         });
         if(!nodes.length)return;
         var built=[];
