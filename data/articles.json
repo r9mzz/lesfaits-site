@@ -1,18 +1,17 @@
 [
   {
     "slug": "tchad-attaque-boko-haram-lac-tchad-militaires",
-    "titre": "Au moins vingt-quatre soldats tués par Boko Haram au Tchad",
+    "titre": "Tchad : 56 soldats tués dans une attaque de Boko Haram",
     "categorie": "societe",
-    "nb_sources": 3,
-    "nb_mots": 170,
+    "nb_sources": 4,
+    "nb_mots": 129,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 07h30",
     "resume": [
-      "Au moins vingt-quatre soldats tchadiens ont été tués et plus de cent blessés lors d'affrontements survenus un jeudi dans la région du lac Tchad, selon l'Agence France-Presse qui s'appuie sur des sources concordantes."
+      "Cinquante-six soldats tchadiens ont été tués et 145 blessés le 24 décembre 2026 dans une attaque de Boko Haram et les combats qui ont suivi, dans la région du lac Tchad, selon le bilan annoncé par l’armée le 25 décembre au soir."
     ],
     "image_keyword": "military patrol sahara",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "bresil-sao-paulo-record-chaleur-noel-2026",
@@ -21,133 +20,110 @@
     "nb_sources": 3,
     "nb_mots": 301,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 07h23",
     "resume": [
       "Le 25 décembre 2026, São Paulo a atteint 36,6 °C, établissant un record de température pour un Noël depuis le début des relevés il y a 83 ans, selon la Protection civile brésilienne."
     ],
     "image_keyword": "sao paulo skyline heat",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "charles-iii-message-noel-ia-humanite",
     "titre": "Charles III met en garde contre l’IA dans son message de Noël",
     "categorie": "tech",
     "nb_sources": 4,
-    "nb_mots": 148,
+    "nb_mots": 138,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 07h18",
     "resume": [
-      "Le roi Charles III a appelé le 25 décembre, dans son message de Noël diffusé sur les chaînes britanniques, à ne pas laisser la technologie « éclipser » l'humanité, évoquant les bouleversements liés à l'intelligence artificielle."
+      "Dans son message de Noël diffusé le 25 décembre 2026, le roi Charles III a appelé à ne pas laisser les nouvelles technologies « éclipser » l’humanité, évoquant les bouleversements liés à l’intelligence artificielle."
     ],
     "image_keyword": "christmas royal palace",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "aop-producteurs-lait-farm-bill-trump-surtaxe",
     "titre": "Les producteurs français de lait dénoncent la Farm Bill américaine sur les AOP",
-    "categorie": "societe",
+    "categorie": "economie",
     "nb_sources": 4,
-    "nb_mots": 210,
+    "nb_mots": 176,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 07h10",
     "resume": [
-      "Yohann Barbe, président de la Fédération française des producteurs de lait, a appelé vendredi la Commission européenne à surtaxer les produits américains en réaction à la Farm Bill promulguée par Donald Trump, qui vise à défendre l'utilisation par les producteurs américains d'au moins 53 dénominations alimentaires européennes."
+      "Le président de la Fédération française des producteurs de lait, Yohann Barbe, a appelé le 25 décembre 2026 la Commission européenne à surtaxer les produits américains, en réaction à une loi qui défend l’usage par les producteurs américains d’au moins 53 dénominations, dont le camembert et le brie."
     ],
     "image_keyword": "french cheese camembert",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "chine-exhorte-etats-unis-cesser-menaces-cuba",
     "titre": "La Chine exhorte les États-Unis à cesser leurs menaces contre Cuba",
     "categorie": "societe",
     "nb_sources": 3,
-    "nb_mots": 159,
+    "nb_mots": 140,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 07h00",
     "resume": [
-      "La Chine a appelé le 25 décembre les États-Unis à cesser immédiatement leurs menaces de recours à la force contre Cuba, après les déclarations de Donald Trump sur une éventuelle intervention militaire."
+      "La Chine a appelé le 25 décembre 2026 les États-Unis à cesser immédiatement leurs menaces de recours à la force contre Cuba, au lendemain de déclarations de Donald Trump sur une éventuelle intervention militaire."
     ],
     "image_keyword": "diplomatic building podium",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
-  },
-  {
-    "slug": "rdc-kinshasa-inondations-115-morts-pluies-diluviennes",
-    "titre": "Au moins 115 morts après des pluies diluviennes à Kinshasa",
-    "categorie": "sante",
-    "nb_sources": 4,
-    "nb_mots": 182,
-    "format": "breve",
-    "date": "26 décembre 2026, 07h56",
-    "resume": [
-      "Au moins 115 personnes sont mortes et 12 portées disparues après des pluies diluviennes qui ont frappé Kinshasa, capitale de la République démocratique du Congo, depuis le lundi 21 décembre 2026."
-    ],
-    "image_keyword": "flooded city houses",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "treve-noel-ukraine-russie-fin-prolongation-refus",
     "titre": "La trêve de Noël entre l’Ukraine et la Russie s’achève sans prolongation",
     "categorie": "societe",
     "nb_sources": 4,
-    "nb_mots": 164,
+    "nb_mots": 171,
     "format": "breve",
-    "date": "26 décembre 2026, 07h56",
+    "date": "26 décembre 2026, 06h49",
     "resume": [
-      "La trêve de Noël de 48 heures conclue entre l'Ukraine et la Russie a pris fin le 25 décembre, sans prolongation malgré les appels de Kiev et de ses partenaires européens."
+      "La trêve de Noël de 48 heures entre l’Ukraine et la Russie a pris fin le 25 décembre 2026 au soir, sans prolongation malgré les appels de Kiev et de ses alliés européens."
     ],
     "image_keyword": "war damaged building",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-26T07:56:44+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "bhv-marais-parly-2-fermeture-definitive-27-decembre",
     "titre": "Le BHV Marais et le BHV Parly 2 ferment définitivement le 27 décembre",
     "categorie": "societe",
     "nb_sources": 5,
-    "nb_mots": 157,
+    "nb_mots": 167,
     "format": "breve",
-    "date": "25 décembre 2026, 20h50",
+    "date": "25 décembre 2026, 20h01",
     "resume": [
-      "Alors que l'enseigne s'apprête à être placée en liquidation judiciaire, la direction du BHV annonce la fermeture définitive de ses magasins BHV Marais et BHV Parly 2."
+      "Le BHV Marais et le BHV Parly 2 fermeront définitivement leurs portes le dimanche 27 décembre 2026 à 19 heures, a annoncé leur direction le 24 décembre, alors que l’enseigne s’apprête à être placée en liquidation judiciaire."
     ],
     "image_keyword": "department store paris facade",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T20:50:31+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "fleuve-paraguay-niveau-record-asuncion-inondations-paraguay",
-    "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion, 28 morts au total",
+    "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion, 28 morts dans le pays",
     "categorie": "environnement",
     "nb_sources": 5,
-    "nb_mots": 177,
+    "nb_mots": 173,
     "format": "breve",
-    "date": "25 décembre 2026, 20h50",
+    "date": "25 décembre 2026, 19h59",
     "resume": [
-      "Le fleuve Paraguay a atteint le 24 décembre un niveau historique de 9,02 mètres à Asuncion, tandis que les inondations liées à El Niño ont fait 28 morts au Paraguay depuis le 8 décembre."
+      "Le fleuve Paraguay a atteint le 24 décembre 2026 au soir un niveau record de 9,02 mètres à Asuncion, tandis que les inondations liées à El Niño ont fait 28 morts dans le pays depuis le 8 décembre."
     ],
     "image_keyword": "flooded river city",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T20:50:31+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "finlande-missile-russe-kh101-abattu-espace-aerien",
-    "titre": "La Finlande identifie l’engin abattu comme un missile de croisière russe",
+    "titre": "L’engin abattu en Finlande était « très probablement » un missile russe",
     "categorie": "societe",
     "nb_sources": 6,
-    "nb_mots": 200,
+    "nb_mots": 167,
     "format": "breve",
-    "date": "25 décembre 2026, 20h50",
+    "date": "25 décembre 2026, 19h39",
     "resume": [
-      "Le 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu le 23 décembre dans le centre du pays était très probablement un missile de croisière russe Kh-101 chargé d'explosifs, précisant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant la Finlande."
+      "L’engin abattu le 23 décembre 2026 dans le centre de la Finlande était « très probablement » un missile de croisière russe Kh-101 chargé d’explosifs, a annoncé le 25 décembre le président finlandais, Alexander Stubb."
     ],
     "image_keyword": "fighter jet radar",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T20:50:31+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "drone-russe-frappe-siege-cicr-kiev-trve-noel",
@@ -156,13 +132,12 @@
     "nb_sources": 4,
     "nb_mots": 135,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 18h01",
     "resume": [
       "Un drone russe a touché et incendié les bureaux du Comité international de la Croix-Rouge à Kyiv le 23 décembre 2026, blessant légèrement un employé, quelques heures avant l’entrée en vigueur d’une trêve de Noël."
     ],
     "image_keyword": "burning office building",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "tribunal-amsterdam-interdiction-lunettes-meta-pays-bas",
@@ -171,13 +146,12 @@
     "nb_sources": 5,
     "nb_mots": 188,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h28",
     "resume": [
       "Le tribunal d'Amsterdam a ordonné le 24 décembre l'arrêt immédiat de la vente des lunettes connectées Meta aux Pays-Bas, estimant qu'elles portent atteinte à la vie privée d'autrui."
     ],
     "image_keyword": "smart glasses camera",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "ghalibaf-passage-navires-chinois-detroit-ormuz-blocus",
@@ -186,13 +160,12 @@
     "nb_sources": 5,
     "nb_mots": 132,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h24",
     "resume": [
       "Le président du Parlement iranien, Mohammad Bagher Ghalibaf, a déclaré vendredi 25 décembre 2026 que son pays avait laissé des navires chinois franchir le détroit d’Ormuz, malgré le blocus naval américain."
     ],
     "image_keyword": "tanker strait hormuz",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "serie-harry-potter-deux-premiers-episodes-hbo-max",
@@ -201,13 +174,12 @@
     "nb_sources": 4,
     "nb_mots": 123,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h19",
     "resume": [
       "Les deux premiers épisodes de la série Harry Potter ont été mis en ligne le 25 décembre à 9 heures, heure française, en exclusivité sur HBO Max, dans environ 110 pays et territoires."
     ],
     "image_keyword": "magic castle night",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "francois-hollande-video-noel-ia-presidentielle-2027",
@@ -216,13 +188,12 @@
     "nb_sources": 6,
     "nb_mots": 143,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h15",
     "resume": [
       "François Hollande a partagé le 25 décembre une vidéo de vœux de Noël d’une minute trente, générée par intelligence artificielle et inspirée de « Retour vers le futur », sans se déclarer candidat à la présidentielle de 2027."
     ],
     "image_keyword": "french elysee palace",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "fusillade-villejuif-val-de-marne-mort-blesse",
@@ -231,13 +202,12 @@
     "nb_sources": 5,
     "nb_mots": 155,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h11",
     "resume": [
       "Une fusillade survenue dans la rue Youri-Gagarine à Villejuif (Val-de-Marne) le vendredi 25 décembre à la mi-journée a fait un mort et un blessé au pronostic vital engagé."
     ],
     "image_keyword": "police tape street",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "rasonque-acces-accelere-cancer-pancreas-france",
@@ -246,13 +216,12 @@
     "nb_sources": 4,
     "nb_mots": 143,
     "format": "breve",
-    "date": "25 décembre 2026, 18h18",
+    "date": "25 décembre 2026, 17h06",
     "resume": [
       "Le laboratoire américain Revolution Medicines s’est engagé le 24 décembre 2026 à ouvrir un accès accéléré en France au Rasonque, son traitement du cancer du pancréas, qu’Emmanuel Macron espère disponible dès janvier."
     ],
     "image_keyword": "pharmaceutical pills laboratory",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T18:18:19+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "senat-gratuite-parkings-hopitaux-adoption",
@@ -261,13 +230,12 @@
     "nb_sources": 3,
     "nb_mots": 136,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h59",
     "resume": [
       "Le Sénat a adopté le 17 décembre la proposition de loi instaurant la gratuité des parkings hospitaliers pour les patients hospitalisés à temps complet, ceux soumis à des soins répétés, les titulaires d’une carte de stationnement pour personnes handicapées et leurs accompagnants, après un premier vote à l’Assemblée nationale en janvier."
     ],
     "image_keyword": "hospital parking building",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "clint-eastwood-mort-96-ans-carmel-californie",
@@ -276,13 +244,12 @@
     "nb_sources": 3,
     "nb_mots": 130,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h42",
     "resume": [
       "Le comédien et cinéaste américain Clint Eastwood s’est éteint le 22 décembre 2026 à l’âge de 96 ans, de causes naturelles selon sa famille, dans sa propriété de Carmel, en Californie."
     ],
     "image_keyword": "hollywood sign sunset",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "sainte-soline-arrete-prefectoral-remplissage-megabassine",
@@ -291,13 +258,12 @@
     "nb_sources": 5,
     "nb_mots": 159,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h30",
     "resume": [
       "Un arrêté publié le 22 décembre 2026 autorise les exploitants de la mégabassine de Sainte-Soline, dans les Deux-Sèvres, à déroger à la protection de plusieurs espèces d’oiseaux, une étape clé avant son remplissage."
     ],
     "image_keyword": "reservoir water rural",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "avions-bruyants-interdits-charles-de-gaulle-2033",
@@ -306,13 +272,12 @@
     "nb_sources": 6,
     "nb_mots": 148,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h21",
     "resume": [
       "Un arrêté publié le 24 décembre au Journal officiel prévoit l'interdiction progressive des avions les plus bruyants à l'aéroport de Paris-Charles-de-Gaulle, avec une exclusion totale à compter du 1er janvier 2033."
     ],
     "image_keyword": "airport runway airplane",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "kinshasa-rdc-115-morts-inondations-pluies-diluviennes",
@@ -321,13 +286,12 @@
     "nb_sources": 4,
     "nb_mots": 132,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h14",
     "resume": [
       "Les pluies diluviennes tombées cette semaine sur Kinshasa, en République démocratique du Congo, ont fait au moins 115 morts et 12 disparus, selon un bilan annoncé dans la nuit du 24 au 25 décembre 2026."
     ],
     "image_keyword": "flooded city street",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "trump-sans-veto-loi-exportations-puces",
@@ -336,13 +300,12 @@
     "nb_sources": 4,
     "nb_mots": 126,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h08",
     "resume": [
       "Donald Trump a annoncé jeudi 24 décembre 2026 qu’il promulguerait la loi restreignant les exportations de puces américaines, malgré ses réserves et les menaces de riposte de la Chine."
     ],
     "image_keyword": "semiconductor chip factory",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "bethlehem-noel-celebrations-cisjordanie-2026",
@@ -351,13 +314,12 @@
     "nb_sources": 4,
     "nb_mots": 147,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 12h00",
     "resume": [
       "Bethléem a fêté Noël le 24 décembre 2026 pour la deuxième année de suite, après deux ans d’interruption liée à la guerre à Gaza, avec environ 600 agents de sécurité déployés dans la ville."
     ],
     "image_keyword": "nativity church bethlehem",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "venezuela-double-seisme-34800-morts-etude-anova",
@@ -366,13 +328,12 @@
     "nb_sources": 6,
     "nb_mots": 136,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h53",
     "resume": [
       "Le consultant privé Anova a estimé le 24 décembre à 34 800 le nombre de décès liés au double séisme du 24 juin dans l’état de La Guaira, au Venezuela, un bilan cinq fois supérieur aux chiffres officiels."
     ],
     "image_keyword": "collapsed building rubble",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "macron-iran-actions-hostiles-entretien-telephonique",
@@ -381,13 +342,12 @@
     "nb_sources": 6,
     "nb_mots": 121,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h49",
     "resume": [
       "Lors d’un entretien téléphonique le 24 décembre 2026, Emmanuel Macron a demandé au président iranien Massoud Pezeshkian de faire cesser les « actions hostiles » contre la France, des accusations que Téhéran rejette."
     ],
     "image_keyword": "diplomatic phone call building",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "cyberattaque-site-paiement-amendes-suspendu",
@@ -396,13 +356,12 @@
     "nb_sources": 5,
     "nb_mots": 171,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h42",
     "resume": [
       "Le site amendes.gouv.fr a été suspendu le 24 décembre à titre conservatoire, après la revendication par un pirate d’un vol de données portant sur 2,7 millions de références d’amendes."
     ],
     "image_keyword": "government building cyber security",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "presidentielle-2027-dates-avancees-11-25-avril",
@@ -411,13 +370,12 @@
     "nb_sources": 4,
     "nb_mots": 146,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h38",
     "resume": [
       "L’Élysée a annoncé le 23 décembre 2026 que les deux tours de l’élection présidentielle 2027 auront lieu les 11 et 25 avril, soit une semaine plus tôt que les dates initialement fixées, les 18 avril et 2 mai."
     ],
     "image_keyword": "elysee palace paris",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "serie-harry-potter-hbo-boycott-jk-rowling",
@@ -426,13 +384,12 @@
     "nb_sources": 5,
     "nb_mots": 133,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h34",
     "resume": [
       "La série Harry Potter est diffusée depuis le 25 décembre 2026 sur HBO Max, sur fond d’appels au boycott lancés par des fans en raison des prises de position de l’autrice J. K. Rowling sur les personnes trans."
     ],
     "image_keyword": "television screen dark room",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "pape-leon-xiv-paix-noel-messe-reveillon-rome",
@@ -441,13 +398,12 @@
     "nb_sources": 5,
     "nb_mots": 138,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h12",
     "resume": [
       "Le pape Léon XIV a appelé de la basilique Saint-Pierre de Rome, le 24 décembre, à ce que « la paix de Noël » se répande dans le monde entier, lors de la messe du réveillon de Noël."
     ],
     "image_keyword": "st peters basilica rome",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "astronautes-sortie-urgente-reparation-refroidissement-iss",
@@ -456,13 +412,12 @@
     "nb_sources": 4,
     "nb_mots": 117,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h07",
     "resume": [
       "Les astronautes Anil Menon et Joshua Kutryk ont effectué le 24 décembre une sortie extravéhiculaire pour tenter de réparer en urgence un système de refroidissement défectueux de la Station spatiale internationale, un blocage d’un dispositif de fixation ayant empêché d’avancer comme espéré."
     ],
     "image_keyword": "space station orbit",
-    "statut_verification": "corrige_automatiquement",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "corrige_automatiquement"
   },
   {
     "slug": "trump-prochaines-semaines-decision-intervention-cuba",
@@ -471,13 +426,12 @@
     "nb_sources": 3,
     "nb_mots": 200,
     "format": "breve",
-    "date": "25 décembre 2026, 13h13",
+    "date": "25 décembre 2026, 11h02",
     "resume": [
       "Donald Trump a déclaré le 24 décembre qu’il déciderait « au cours des prochaines semaines » d’une éventuelle intervention militaire des États-Unis contre Cuba, alors que les tensions entre Washington et La Havane s’intensifient."
     ],
     "image_keyword": "warship caribbean sea",
-    "statut_verification": "conforme_du_premier_coup",
-    "date_iso": "2026-12-25T13:13:01+01:00"
+    "statut_verification": "conforme_du_premier_coup"
   },
   {
     "slug": "cisjordanie-armee-demante-six-avant-postes-colons",
