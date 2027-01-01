@@ -20,7 +20,7 @@
   <link rel="alternate" type="application/rss+xml" title="Les Faits — RSS" href="/feed.xml"/>
   <title>Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh — Les Faits</title>
   <base href="/"/>
-  <!--vitesse--><link rel="preload" href="/src/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin/><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"selector_matches":"a[href*='#'],a[target],a[download]"}}]},"eagerness":"moderate"}]}</script><!--/vitesse--><link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=16"/>
+  <!--vitesse--><link rel="preload" href="/src/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin/><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"selector_matches":"a[href*='#'],a[target],a[download]"}}]},"eagerness":"moderate"}]}</script><link rel="expect" href="/articles/redmi-15-5g-smartphone-abordable.html#photo" blocking="render"/><!--/vitesse--><link rel="stylesheet" href="/src/style.css?v=8"/><link rel="stylesheet" href="/src/v4.css?v=17"/>
   <script>
 (function(){var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s==='dark'?'dark':'light');
   // Header scroll shadow
@@ -71,6 +71,23 @@ var r=d.filter(function(a){return tous(a.titre+" "+[].concat(a.resume||[]).join(
 r=r.filter(function(a){return !z(a)}).concat(r.filter(z));$("pg3qn").textContent=r.length?"":"Rien trouvé. Essayez un autre mot.";
 $("pg3qr").innerHTML=r.slice(0,20).map(function(a){return '<a href="/articles/'+a.slug+'.html"><span class="pg3-im"><img loading="lazy" decoding="async" src="/assets/images/'+a.slug+'-480.webp" alt="" onerror="this.remove()"></span><span>'+e(a.titre)+'<small><b class="r--'+a.categorie+'">'+(C[a.categorie]||"")+'</b> · '+e((a.date||"").split(",")[0].replace(/^1 /,"1er "))+'</small></span></a>'}).join("");$("pg3qr").scrollTop=0;c.add("r");reste()})};
 document.querySelectorAll(".pg3-nav a:not([id]),.pg3-me a").forEach(function(a){if(a.pathname===location.pathname&&!a.hash)a.setAttribute("aria-current","page")});
+/* La photo touchée va à sa place dans la brève, et y revient au retour (01/01, avec Sablio). La page est
+   là et se clique dès la première image ; un navigateur qui ne sait pas faire l'ouvre comme avant.
+   Un téléphone trop lent à le préparer (plus de 70 ms) ne le refait plus de la visite. */
+var memo={};try{memo=sessionStorage;memo.vole=memo.vole||""}catch(x){memo={}}
+if(memo.lent)document.head.appendChild(document.createElement("style")).textContent="@view-transition{navigation:none}";
+var vue=function(m){var b=m&&m.getBoundingClientRect();return b&&b.width&&b.bottom>0&&b.top<innerHeight&&b.right>0&&b.left<innerWidth?m:null},
+tete=function(){return vue(document.querySelector(".art__hero"))},
+photo=function(u){var l=document.querySelectorAll('a[href$="'+u+'"]'),i,m;if(u.indexOf("/articles/"))return null;for(i=0;i<l.length;i++)if(m=vue(l[i].querySelector("img:not(.halo)")))return m;return null},
+vole=function(t,m){if(!m)return t.skipTransition();var r=document.documentElement.classList;m.classList.add("vole");r.toggle("revient",!m.matches(".art__hero"));var f=function(){m.classList.remove("vole");r.remove("revient")};t.finished.then(f,f)},
+chemin=function(e){return new URL(e.url).pathname};
+addEventListener("pageswap",function(e){var t=e.viewTransition,a=e.activation;if(!t)return;if(!a||!a.entry)return t.skipTransition();
+var c=photo(chemin(a.entry));memo.vole=c?chemin(a.entry)+" "+c.currentSrc:"";vole(t,a.navigationType==="traverse"?tete()||c:c||tete())});
+addEventListener("pagereveal",function(e){var t=e.viewTransition,a=window.navigation&&navigation.activation,h=document.querySelector(".art__hero"),v=(memo.vole||"").split(" "),d=performance.now();
+/* la petite photo, déjà chargée, attend derrière la grande : pas de trou gris à l'ouverture */
+if(h&&!h.complete&&v[0]===location.pathname&&v[1])h.style.background='url("'+v[1]+'") center/cover';
+if(!t)return;t.ready.then(function(){if(performance.now()-d>70)memo.lent=1}).catch(function(){});if(!a||!a.from)return t.skipTransition();
+var c=photo(chemin(a.from));vole(t,a.navigationType==="traverse"?c||tete():tete()||c)});
 /* Safari et Firefox : la page visée est chargée dès qu'on pose le doigt (26/12). */
 if(!(HTMLScriptElement.supports&&HTMLScriptElement.supports("speculationrules"))){var vus={};["touchstart","mouseover"].forEach(function(e){document.addEventListener(e,function(v){var a=v.target.closest&&v.target.closest("a[href]");if(!a||a.origin!==location.origin||a.hash||a.target||!/(\/|\.html)$/.test(a.pathname)||vus[a.href])return;vus[a.href]=1;fetch(a.href).catch(function(){})},{passive:true})})}
 })();</script><!--/pg3-barre-->
@@ -122,7 +139,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();
   
   <div class="art__rule"></div>
   <!-- Image source: Pexels / Alexas Fotos | Type: pexels -->
-<figure class="article__hero" data-img-source="pexels" data-img-credit="Pexels / Alexas Fotos" style="margin-bottom:28px"><img class="art__hero" src="assets/images/redmi-15-5g-smartphone-abordable.jpg" alt="Illustration : Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh" loading="eager" fetchpriority="high" style="aspect-ratio:16/9;object-fit:cover"/></figure>
+<figure class="article__hero" data-img-source="pexels" data-img-credit="Pexels / Alexas Fotos" style="margin-bottom:28px"><img id="photo" class="art__hero" src="assets/images/redmi-15-5g-smartphone-abordable.jpg" alt="Illustration : Redmi 15 5G : un smartphone abordable avec écran 144 Hz et batterie 7000 mAh" loading="eager" fetchpriority="high" style="aspect-ratio:16/9;object-fit:cover"/></figure>
   <p class="art__resume">Le Redmi 15 5G est un smartphone abordable proposé par Xiaomi, équipé d’un écran de 6,9 pouces avec un taux de rafraîchissement de 144 Hz et d’une batterie de 7000 mAh, selon les spécifications techniques fournies par Xiaomi France. Ce modèle est actuellement disponible à moins de 150 €, ce qui en fait une offre attractive pour les consommateurs à la recherche d’un smartphone performant sans dépasser les 150 €, comme indiqué sur le site de Futura Sciences. Le Redmi 15 5G est équipé d’un processeur Qualcomm Snapdragon 6s Gen 3, d’un capteur photo principal de 50 mégapixels assisté par l’IA et d’une connectivité 5G en version mondiale, selon les caractéristiques techniques fournies par Xiaomi France.</p>
   <h2 class="art__h2">Les faits</h2><p>Selon les spécifications techniques fournies par Xiaomi France, le Redmi 15 5G est équipé d’un écran de 6,9 pouces avec un taux de rafraîchissement de 144 Hz, ce qui en fait un choix attractif pour les utilisateurs qui recherchent une expérience visuelle fluide. D’après les tests réalisés par les sites spécialisés tels que Les Mobiles et Notebookcheck, le Redmi 15 5G offre une autonomie record grâce à sa batterie de 7000 mAh. Selon les tests de Frandroid, le Redmi 15 5G est capable de tenir plus de deux jours avec une utilisation intensive. Le processeur Qualcomm Snapdragon 6s Gen 3 équipant ce modèle est conçu pour offrir une réactivité convaincante pour les usages quotidiens, sans atteindre les sommets des processeurs haut de gamme, selon les informations fournies par Qualcomm.</p>
   <h2 class="art__h2">Contexte</h2><p>Le marché des smartphones abordables est en constante évolution, avec des marques telles que Xiaomi qui proposent des modèles de plus en plus performants à des prix de plus en plus compétitifs. Selon les données de marché fournies par les sites spécialisés, le Redmi 15 5G est l’un des meilleurs choix pour les consommateurs qui recherchent un smartphone abordable avec des caractéristiques techniques de haut niveau. D’après les comparatifs réalisés par les sites tels que Idealo, le Redmi 15 5G est actuellement l’un des meilleurs smartphones 5G disponibles à moins de 150 €. Les tests réalisés par les sites spécialisés tels que Unite4buy et Nomade Urbain ont également mis en évidence les qualités de ce modèle, notamment en termes d’autonomie et de performances.</p>
