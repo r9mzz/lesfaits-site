@@ -5,13 +5,58 @@
     <link>https://lesfaits.info/</link>
     <description>Journal numérique français rédigé par IA. Juste les faits. Aucun parti pris.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:37:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:29:29 GMT</lastBuildDate>
     <ns0:link href="https://lesfaits.info/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://lesfaits.info/assets/images/og-default.jpg</url>
       <title>Les Faits</title>
       <link>https://lesfaits.info/</link>
     </image>
+    <item>
+      <title>Le RER B rouvre samedi au sud de Paris après deux semaines de fermeture</title>
+      <link>https://lesfaits.info/articles/rer-b-reprise-trafic-sud-paris-janvier-2027.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/rer-b-reprise-trafic-sud-paris-janvier-2027.html</guid>
+      <description>Le trafic du RER B reprend samedi entre Antony et Le Guichet, après quatorze jours d'interruption au sud de Paris causés par un incendie survenu en gare de Massy-Palaiseau.</description>
+      <category>societe</category>
+      <enclosure url="https://lesfaits.info/assets/images/rer-b-reprise-trafic-sud-paris-janvier-2027.jpg" type="image/jpeg" length="0" />
+      <pubDate>Fri, 01 Jan 2027 22:29:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Who annonce un nouvel album pour le printemps 2027</title>
+      <link>https://lesfaits.info/articles/the-who-nouvel-album-printemps-2027.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/the-who-nouvel-album-printemps-2027.html</guid>
+      <description>Le groupe britannique The Who sortira un nouvel album à la fin du printemps 2027, son premier depuis sept ans, a annoncé le guitariste Pete Townshend le 1er janvier sur les réseaux sociaux.</description>
+      <category>societe</category>
+      <enclosure url="https://lesfaits.info/assets/images/the-who-nouvel-album-printemps-2027.jpg" type="image/jpeg" length="0" />
+      <pubDate>Fri, 01 Jan 2027 22:29:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Louie Pérez, cofondateur de Los Lobos, est mort à 73 ans</title>
+      <link>https://lesfaits.info/articles/louie-perez-cofondateur-los-lobos-mort-73-ans.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/louie-perez-cofondateur-los-lobos-mort-73-ans.html</guid>
+      <description>Louie Pérez, cofondateur du groupe Los Lobos, est mort le 31 décembre 2026 à l'âge de 73 ans des suites d'un accident vasculaire cérébral, ont annoncé les membres du groupe.</description>
+      <category>societe</category>
+      <enclosure url="https://lesfaits.info/assets/images/louie-perez-cofondateur-los-lobos-mort-73-ans.jpg" type="image/jpeg" length="0" />
+      <pubDate>Fri, 01 Jan 2027 22:29:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Le site de Bourges piraté par le hacker 0xRuby, qui interpelle Nuñez</title>
+      <link>https://lesfaits.info/articles/cyberattaque-ville-bourges-hacker-0xruby-nunez.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/cyberattaque-ville-bourges-hacker-0xruby-nunez.html</guid>
+      <description>Le site internet de la ville de Bourges a été piraté dans la nuit du 31 décembre au 1er janvier, dans une action revendiquée par le hacker 0xRuby, déjà responsable d'attaques contre des sites gouvernementaux.</description>
+      <category>tech</category>
+      <enclosure url="https://lesfaits.info/assets/images/cyberattaque-ville-bourges-hacker-0xruby-nunez.jpg" type="image/jpeg" length="0" />
+      <pubDate>Fri, 01 Jan 2027 22:29:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Le Royaume-Uni interdit à vie la vente de tabac aux nés après 2008</title>
+      <link>https://lesfaits.info/articles/royaume-uni-interdiction-vie-tabac-nez-2009.html</link>
+      <guid isPermaLink="true">https://lesfaits.info/articles/royaume-uni-interdiction-vie-tabac-nez-2009.html</guid>
+      <description>Le 1er janvier 2027, le Royaume-Uni a interdit la vente de tabac à toute personne née à partir du 1er janvier 2009, devenant le premier pays européen à instaurer une telle interdiction générationnelle à vie.</description>
+      <category>societe</category>
+      <enclosure url="https://lesfaits.info/assets/images/royaume-uni-interdiction-vie-tabac-nez-2009.jpg" type="image/jpeg" length="0" />
+      <pubDate>Fri, 01 Jan 2027 22:29:30 GMT</pubDate>
+    </item>
     <item>
       <title>Le Conseil constitutionnel valide les budgets 2027 et censure la taxe lapin</title>
       <link>https://lesfaits.info/articles/conseil-constitutionnel-budget-2027-censure-taxe-lapin.html</link>
@@ -145,51 +190,6 @@
       <description>Selon Radio France et la BBC, plus de 30 000 membres de la communauté arabe Mahamid ont fui le Niger vers le Tchad et le Nigeria avant la date limite du 31 décembre fixée par les autorités militaires de Niamey.</description>
       <category>societe</category>
       <enclosure url="https://lesfaits.info/assets/images/niger-expulsion-mahamid-plus-30000-deplaces.jpg" type="image/jpeg" length="0" />
-      <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Auckland et Sydney ouvrent les célébrations du Nouvel An 2027</title>
-      <link>https://lesfaits.info/articles/auckland-sydney-nouvel-an-2027-feux-artifice.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/auckland-sydney-nouvel-an-2027-feux-artifice.html</guid>
-      <description>Auckland et Sydney ont été les premières grandes villes au monde à accueillir le Nouvel An 2027, ce 1er janvier, avec des feux d'artifice dans le Pacifique.</description>
-      <category>societe</category>
-      <enclosure url="https://lesfaits.info/assets/images/auckland-sydney-nouvel-an-2027-feux-artifice.jpg" type="image/jpeg" length="0" />
-      <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tempête Éric : jusqu’à 80 cm de neige attendus en Savoie ce week-end</title>
-      <link>https://lesfaits.info/articles/tempete-eric-savoie-80-cm-neige-stations-ski.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/tempete-eric-savoie-80-cm-neige-stations-ski.html</guid>
-      <description>La tempête Éric doit frapper la Savoie à partir du vendredi 1er janvier avec jusqu'à 80 cm de neige attendus en altitude, compliquant fortement l'accès aux stations de ski en fin de vacances d'hiver.</description>
-      <category>societe</category>
-      <enclosure url="https://lesfaits.info/assets/images/tempete-eric-savoie-80-cm-neige-stations-ski.jpg" type="image/jpeg" length="0" />
-      <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deux maladies rares ajoutées au dépistage néonatal à partir de septembre 2027</title>
-      <link>https://lesfaits.info/articles/depistage-neonatal-deux-maladies-rares-septembre-2027.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/depistage-neonatal-deux-maladies-rares-septembre-2027.html</guid>
-      <description>Un arrêté publié au Journal officiel le 31 décembre 2026 élargit le dépistage néonatal au déficit en biotinidase et à la galactosémie pour les enfants nés à compter du 1er septembre 2027.</description>
-      <category>sante</category>
-      <enclosure url="https://lesfaits.info/assets/images/depistage-neonatal-deux-maladies-rares-septembre-2027.jpg" type="image/jpeg" length="0" />
-      <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Antonio Guterres quitte l’ONU après dix ans de mandat</title>
-      <link>https://lesfaits.info/articles/guterres-quitte-onu-dix-ans-mandat.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/guterres-quitte-onu-dix-ans-mandat.html</guid>
-      <description>Antonio Guterres a quitté ses fonctions de secrétaire général de l'ONU le 31 décembre 2026, mettant fin à dix années de mandat à la tête de l'organisation.</description>
-      <category>societe</category>
-      <enclosure url="https://lesfaits.info/assets/images/guterres-quitte-onu-dix-ans-mandat.jpg" type="image/jpeg" length="0" />
-      <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trump signe une loi interdisant les voitures chinoises jusqu’en 2042</title>
-      <link>https://lesfaits.info/articles/trump-loi-interdiction-voitures-chinoises-2042.html</link>
-      <guid isPermaLink="true">https://lesfaits.info/articles/trump-loi-interdiction-voitures-chinoises-2042.html</guid>
-      <description>Donald Trump a signé le 30 décembre 2026 une loi interdisant la vente, l'importation et la fabrication de voitures chinoises aux États-Unis pendant quinze ans, au moins jusqu'en 2042.</description>
-      <category>societe</category>
-      <enclosure url="https://lesfaits.info/assets/images/trump-loi-interdiction-voitures-chinoises-2042.jpg" type="image/jpeg" length="0" />
       <pubDate>Thu, 31 Dec 2026 19:27:19 GMT</pubDate>
     </item>
   </channel>
